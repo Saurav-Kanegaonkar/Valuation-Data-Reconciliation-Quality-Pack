@@ -1,0 +1,5 @@
+product_code,records,recon_exceptions,anomaly_count,avg_abs_recon_diff,recon_rate_pct
+ANN,4800,60,24,28.408485416666664,1.25
+LTC,4800,60,24,29.010529166666704,1.25
+TERM,4800,60,24,29.77887708333344,1.25
+WL,4800,60,25,28.358491666666723,1.25

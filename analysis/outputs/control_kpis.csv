@@ -1,0 +1,6 @@
+metric,value
+Model-point records tested,19200.0
+Reconciliation exceptions,240.0
+Variance anomalies,97.0
+Open control exceptions,120.0
+Average pipeline freshness (minutes),95.8

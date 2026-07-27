@@ -1,0 +1,1601 @@
+model_point_id,product_code,product_name,legal_entity,entity_name,issue_age,status
+MP00001,TERM,Term Life,US01,US Individual,36,active
+MP00002,WL,Whole Life,CA01,Canada Individual,37,active
+MP00003,ANN,Annuity,US02,US Group,38,active
+MP00004,LTC,Long-Term Care,US01,US Individual,39,active
+MP00005,TERM,Term Life,CA01,Canada Individual,40,active
+MP00006,WL,Whole Life,US02,US Group,41,active
+MP00007,ANN,Annuity,US01,US Individual,42,active
+MP00008,LTC,Long-Term Care,CA01,Canada Individual,43,active
+MP00009,TERM,Term Life,US02,US Group,44,active
+MP00010,WL,Whole Life,US01,US Individual,45,active
+MP00011,ANN,Annuity,CA01,Canada Individual,46,active
+MP00012,LTC,Long-Term Care,US02,US Group,47,active
+MP00013,TERM,Term Life,US01,US Individual,48,active
+MP00014,WL,Whole Life,CA01,Canada Individual,49,active
+MP00015,ANN,Annuity,US02,US Group,50,active
+MP00016,LTC,Long-Term Care,US01,US Individual,51,active
+MP00017,TERM,Term Life,CA01,Canada Individual,52,active
+MP00018,WL,Whole Life,US02,US Group,53,active
+MP00019,ANN,Annuity,US01,US Individual,54,active
+MP00020,LTC,Long-Term Care,CA01,Canada Individual,55,active
+MP00021,TERM,Term Life,US02,US Group,56,active
+MP00022,WL,Whole Life,US01,US Individual,57,active
+MP00023,ANN,Annuity,CA01,Canada Individual,58,active
+MP00024,LTC,Long-Term Care,US02,US Group,59,active
+MP00025,TERM,Term Life,US01,US Individual,60,active
+MP00026,WL,Whole Life,CA01,Canada Individual,61,active
+MP00027,ANN,Annuity,US02,US Group,62,active
+MP00028,LTC,Long-Term Care,US01,US Individual,63,active
+MP00029,TERM,Term Life,CA01,Canada Individual,64,active
+MP00030,WL,Whole Life,US02,US Group,65,active
+MP00031,ANN,Annuity,US01,US Individual,66,active
+MP00032,LTC,Long-Term Care,CA01,Canada Individual,67,active
+MP00033,TERM,Term Life,US02,US Group,68,active
+MP00034,WL,Whole Life,US01,US Individual,69,active
+MP00035,ANN,Annuity,CA01,Canada Individual,70,active
+MP00036,LTC,Long-Term Care,US02,US Group,71,active
+MP00037,TERM,Term Life,US01,US Individual,72,active
+MP00038,WL,Whole Life,CA01,Canada Individual,73,active
+MP00039,ANN,Annuity,US02,US Group,74,active
+MP00040,LTC,Long-Term Care,US01,US Individual,75,active
+MP00041,TERM,Term Life,CA01,Canada Individual,76,active
+MP00042,WL,Whole Life,US02,US Group,35,active
+MP00043,ANN,Annuity,US01,US Individual,36,active
+MP00044,LTC,Long-Term Care,CA01,Canada Individual,37,active
+MP00045,TERM,Term Life,US02,US Group,38,active
+MP00046,WL,Whole Life,US01,US Individual,39,active
+MP00047,ANN,Annuity,CA01,Canada Individual,40,active
+MP00048,LTC,Long-Term Care,US02,US Group,41,active
+MP00049,TERM,Term Life,US01,US Individual,42,active
+MP00050,WL,Whole Life,CA01,Canada Individual,43,active
+MP00051,ANN,Annuity,US02,US Group,44,active
+MP00052,LTC,Long-Term Care,US01,US Individual,45,active
+MP00053,TERM,Term Life,CA01,Canada Individual,46,active
+MP00054,WL,Whole Life,US02,US Group,47,active
+MP00055,ANN,Annuity,US01,US Individual,48,active
+MP00056,LTC,Long-Term Care,CA01,Canada Individual,49,active
+MP00057,TERM,Term Life,US02,US Group,50,active
+MP00058,WL,Whole Life,US01,US Individual,51,active
+MP00059,ANN,Annuity,CA01,Canada Individual,52,active
+MP00060,LTC,Long-Term Care,US02,US Group,53,active
+MP00061,TERM,Term Life,US01,US Individual,54,active
+MP00062,WL,Whole Life,CA01,Canada Individual,55,active
+MP00063,ANN,Annuity,US02,US Group,56,active
+MP00064,LTC,Long-Term Care,US01,US Individual,57,active
+MP00065,TERM,Term Life,CA01,Canada Individual,58,active
+MP00066,WL,Whole Life,US02,US Group,59,active
+MP00067,ANN,Annuity,US01,US Individual,60,active
+MP00068,LTC,Long-Term Care,CA01,Canada Individual,61,active
+MP00069,TERM,Term Life,US02,US Group,62,active
+MP00070,WL,Whole Life,US01,US Individual,63,active
+MP00071,ANN,Annuity,CA01,Canada Individual,64,active
+MP00072,LTC,Long-Term Care,US02,US Group,65,active
+MP00073,TERM,Term Life,US01,US Individual,66,active
+MP00074,WL,Whole Life,CA01,Canada Individual,67,active
+MP00075,ANN,Annuity,US02,US Group,68,active
+MP00076,LTC,Long-Term Care,US01,US Individual,69,active
+MP00077,TERM,Term Life,CA01,Canada Individual,70,active
+MP00078,WL,Whole Life,US02,US Group,71,active
+MP00079,ANN,Annuity,US01,US Individual,72,active
+MP00080,LTC,Long-Term Care,CA01,Canada Individual,73,active
+MP00081,TERM,Term Life,US02,US Group,74,active
+MP00082,WL,Whole Life,US01,US Individual,75,active
+MP00083,ANN,Annuity,CA01,Canada Individual,76,active
+MP00084,LTC,Long-Term Care,US02,US Group,35,active
+MP00085,TERM,Term Life,US01,US Individual,36,active
+MP00086,WL,Whole Life,CA01,Canada Individual,37,active
+MP00087,ANN,Annuity,US02,US Group,38,active
+MP00088,LTC,Long-Term Care,US01,US Individual,39,active
+MP00089,TERM,Term Life,CA01,Canada Individual,40,active
+MP00090,WL,Whole Life,US02,US Group,41,active
+MP00091,ANN,Annuity,US01,US Individual,42,active
+MP00092,LTC,Long-Term Care,CA01,Canada Individual,43,active
+MP00093,TERM,Term Life,US02,US Group,44,active
+MP00094,WL,Whole Life,US01,US Individual,45,active
+MP00095,ANN,Annuity,CA01,Canada Individual,46,active
+MP00096,LTC,Long-Term Care,US02,US Group,47,active
+MP00097,TERM,Term Life,US01,US Individual,48,active
+MP00098,WL,Whole Life,CA01,Canada Individual,49,active
+MP00099,ANN,Annuity,US02,US Group,50,active
+MP00100,LTC,Long-Term Care,US01,US Individual,51,active
+MP00101,TERM,Term Life,CA01,Canada Individual,52,active
+MP00102,WL,Whole Life,US02,US Group,53,active
+MP00103,ANN,Annuity,US01,US Individual,54,active
+MP00104,LTC,Long-Term Care,CA01,Canada Individual,55,active
+MP00105,TERM,Term Life,US02,US Group,56,active
+MP00106,WL,Whole Life,US01,US Individual,57,active
+MP00107,ANN,Annuity,CA01,Canada Individual,58,active
+MP00108,LTC,Long-Term Care,US02,US Group,59,active
+MP00109,TERM,Term Life,US01,US Individual,60,active
+MP00110,WL,Whole Life,CA01,Canada Individual,61,active
+MP00111,ANN,Annuity,US02,US Group,62,active
+MP00112,LTC,Long-Term Care,US01,US Individual,63,active
+MP00113,TERM,Term Life,CA01,Canada Individual,64,active
+MP00114,WL,Whole Life,US02,US Group,65,active
+MP00115,ANN,Annuity,US01,US Individual,66,active
+MP00116,LTC,Long-Term Care,CA01,Canada Individual,67,active
+MP00117,TERM,Term Life,US02,US Group,68,active
+MP00118,WL,Whole Life,US01,US Individual,69,active
+MP00119,ANN,Annuity,CA01,Canada Individual,70,active
+MP00120,LTC,Long-Term Care,US02,US Group,71,active
+MP00121,TERM,Term Life,US01,US Individual,72,active
+MP00122,WL,Whole Life,CA01,Canada Individual,73,active
+MP00123,ANN,Annuity,US02,US Group,74,active
+MP00124,LTC,Long-Term Care,US01,US Individual,75,active
+MP00125,TERM,Term Life,CA01,Canada Individual,76,active
+MP00126,WL,Whole Life,US02,US Group,35,active
+MP00127,ANN,Annuity,US01,US Individual,36,active
+MP00128,LTC,Long-Term Care,CA01,Canada Individual,37,active
+MP00129,TERM,Term Life,US02,US Group,38,active
+MP00130,WL,Whole Life,US01,US Individual,39,active
+MP00131,ANN,Annuity,CA01,Canada Individual,40,active
+MP00132,LTC,Long-Term Care,US02,US Group,41,active
+MP00133,TERM,Term Life,US01,US Individual,42,active
+MP00134,WL,Whole Life,CA01,Canada Individual,43,active
+MP00135,ANN,Annuity,US02,US Group,44,active
+MP00136,LTC,Long-Term Care,US01,US Individual,45,active
+MP00137,TERM,Term Life,CA01,Canada Individual,46,active
+MP00138,WL,Whole Life,US02,US Group,47,active
+MP00139,ANN,Annuity,US01,US Individual,48,active
+MP00140,LTC,Long-Term Care,CA01,Canada Individual,49,active
+MP00141,TERM,Term Life,US02,US Group,50,active
+MP00142,WL,Whole Life,US01,US Individual,51,active
+MP00143,ANN,Annuity,CA01,Canada Individual,52,active
+MP00144,LTC,Long-Term Care,US02,US Group,53,active
+MP00145,TERM,Term Life,US01,US Individual,54,active
+MP00146,WL,Whole Life,CA01,Canada Individual,55,active
+MP00147,ANN,Annuity,US02,US Group,56,active
+MP00148,LTC,Long-Term Care,US01,US Individual,57,active
+MP00149,TERM,Term Life,CA01,Canada Individual,58,active
+MP00150,WL,Whole Life,US02,US Group,59,active
+MP00151,ANN,Annuity,US01,US Individual,60,active
+MP00152,LTC,Long-Term Care,CA01,Canada Individual,61,active
+MP00153,TERM,Term Life,US02,US Group,62,active
+MP00154,WL,Whole Life,US01,US Individual,63,active
+MP00155,ANN,Annuity,CA01,Canada Individual,64,active
+MP00156,LTC,Long-Term Care,US02,US Group,65,active
+MP00157,TERM,Term Life,US01,US Individual,66,active
+MP00158,WL,Whole Life,CA01,Canada Individual,67,active
+MP00159,ANN,Annuity,US02,US Group,68,active
+MP00160,LTC,Long-Term Care,US01,US Individual,69,active
+MP00161,TERM,Term Life,CA01,Canada Individual,70,active
+MP00162,WL,Whole Life,US02,US Group,71,active
+MP00163,ANN,Annuity,US01,US Individual,72,active
+MP00164,LTC,Long-Term Care,CA01,Canada Individual,73,active
+MP00165,TERM,Term Life,US02,US Group,74,active
+MP00166,WL,Whole Life,US01,US Individual,75,active
+MP00167,ANN,Annuity,CA01,Canada Individual,76,active
+MP00168,LTC,Long-Term Care,US02,US Group,35,active
+MP00169,TERM,Term Life,US01,US Individual,36,active
+MP00170,WL,Whole Life,CA01,Canada Individual,37,active
+MP00171,ANN,Annuity,US02,US Group,38,active
+MP00172,LTC,Long-Term Care,US01,US Individual,39,active
+MP00173,TERM,Term Life,CA01,Canada Individual,40,active
+MP00174,WL,Whole Life,US02,US Group,41,active
+MP00175,ANN,Annuity,US01,US Individual,42,active
+MP00176,LTC,Long-Term Care,CA01,Canada Individual,43,active
+MP00177,TERM,Term Life,US02,US Group,44,active
+MP00178,WL,Whole Life,US01,US Individual,45,active
+MP00179,ANN,Annuity,CA01,Canada Individual,46,active
+MP00180,LTC,Long-Term Care,US02,US Group,47,active
+MP00181,TERM,Term Life,US01,US Individual,48,active
+MP00182,WL,Whole Life,CA01,Canada Individual,49,active
+MP00183,ANN,Annuity,US02,US Group,50,active
+MP00184,LTC,Long-Term Care,US01,US Individual,51,active
+MP00185,TERM,Term Life,CA01,Canada Individual,52,active
+MP00186,WL,Whole Life,US02,US Group,53,active
+MP00187,ANN,Annuity,US01,US Individual,54,active
+MP00188,LTC,Long-Term Care,CA01,Canada Individual,55,active
+MP00189,TERM,Term Life,US02,US Group,56,active
+MP00190,WL,Whole Life,US01,US Individual,57,active
+MP00191,ANN,Annuity,CA01,Canada Individual,58,active
+MP00192,LTC,Long-Term Care,US02,US Group,59,active
+MP00193,TERM,Term Life,US01,US Individual,60,active
+MP00194,WL,Whole Life,CA01,Canada Individual,61,active
+MP00195,ANN,Annuity,US02,US Group,62,active
+MP00196,LTC,Long-Term Care,US01,US Individual,63,active
+MP00197,TERM,Term Life,CA01,Canada Individual,64,active
+MP00198,WL,Whole Life,US02,US Group,65,active
+MP00199,ANN,Annuity,US01,US Individual,66,active
+MP00200,LTC,Long-Term Care,CA01,Canada Individual,67,active
+MP00201,TERM,Term Life,US02,US Group,68,active
+MP00202,WL,Whole Life,US01,US Individual,69,active
+MP00203,ANN,Annuity,CA01,Canada Individual,70,active
+MP00204,LTC,Long-Term Care,US02,US Group,71,active
+MP00205,TERM,Term Life,US01,US Individual,72,active
+MP00206,WL,Whole Life,CA01,Canada Individual,73,active
+MP00207,ANN,Annuity,US02,US Group,74,active
+MP00208,LTC,Long-Term Care,US01,US Individual,75,active
+MP00209,TERM,Term Life,CA01,Canada Individual,76,active
+MP00210,WL,Whole Life,US02,US Group,35,active
+MP00211,ANN,Annuity,US01,US Individual,36,active
+MP00212,LTC,Long-Term Care,CA01,Canada Individual,37,active
+MP00213,TERM,Term Life,US02,US Group,38,active
+MP00214,WL,Whole Life,US01,US Individual,39,active
+MP00215,ANN,Annuity,CA01,Canada Individual,40,active
+MP00216,LTC,Long-Term Care,US02,US Group,41,active
+MP00217,TERM,Term Life,US01,US Individual,42,active
+MP00218,WL,Whole Life,CA01,Canada Individual,43,active
+MP00219,ANN,Annuity,US02,US Group,44,active
+MP00220,LTC,Long-Term Care,US01,US Individual,45,active
+MP00221,TERM,Term Life,CA01,Canada Individual,46,active
+MP00222,WL,Whole Life,US02,US Group,47,active
+MP00223,ANN,Annuity,US01,US Individual,48,active
+MP00224,LTC,Long-Term Care,CA01,Canada Individual,49,active
+MP00225,TERM,Term Life,US02,US Group,50,active
+MP00226,WL,Whole Life,US01,US Individual,51,active
+MP00227,ANN,Annuity,CA01,Canada Individual,52,active
+MP00228,LTC,Long-Term Care,US02,US Group,53,active
+MP00229,TERM,Term Life,US01,US Individual,54,active
+MP00230,WL,Whole Life,CA01,Canada Individual,55,active
+MP00231,ANN,Annuity,US02,US Group,56,active
+MP00232,LTC,Long-Term Care,US01,US Individual,57,active
+MP00233,TERM,Term Life,CA01,Canada Individual,58,active
+MP00234,WL,Whole Life,US02,US Group,59,active
+MP00235,ANN,Annuity,US01,US Individual,60,active
+MP00236,LTC,Long-Term Care,CA01,Canada Individual,61,active
+MP00237,TERM,Term Life,US02,US Group,62,active
+MP00238,WL,Whole Life,US01,US Individual,63,active
+MP00239,ANN,Annuity,CA01,Canada Individual,64,active
+MP00240,LTC,Long-Term Care,US02,US Group,65,active
+MP00241,TERM,Term Life,US01,US Individual,66,active
+MP00242,WL,Whole Life,CA01,Canada Individual,67,active
+MP00243,ANN,Annuity,US02,US Group,68,active
+MP00244,LTC,Long-Term Care,US01,US Individual,69,active
+MP00245,TERM,Term Life,CA01,Canada Individual,70,active
+MP00246,WL,Whole Life,US02,US Group,71,active
+MP00247,ANN,Annuity,US01,US Individual,72,active
+MP00248,LTC,Long-Term Care,CA01,Canada Individual,73,active
+MP00249,TERM,Term Life,US02,US Group,74,active
+MP00250,WL,Whole Life,US01,US Individual,75,active
+MP00251,ANN,Annuity,CA01,Canada Individual,76,active
+MP00252,LTC,Long-Term Care,US02,US Group,35,active
+MP00253,TERM,Term Life,US01,US Individual,36,active
+MP00254,WL,Whole Life,CA01,Canada Individual,37,active
+MP00255,ANN,Annuity,US02,US Group,38,active
+MP00256,LTC,Long-Term Care,US01,US Individual,39,active
+MP00257,TERM,Term Life,CA01,Canada Individual,40,active
+MP00258,WL,Whole Life,US02,US Group,41,active
+MP00259,ANN,Annuity,US01,US Individual,42,active
+MP00260,LTC,Long-Term Care,CA01,Canada Individual,43,active
+MP00261,TERM,Term Life,US02,US Group,44,active
+MP00262,WL,Whole Life,US01,US Individual,45,active
+MP00263,ANN,Annuity,CA01,Canada Individual,46,active
+MP00264,LTC,Long-Term Care,US02,US Group,47,active
+MP00265,TERM,Term Life,US01,US Individual,48,active
+MP00266,WL,Whole Life,CA01,Canada Individual,49,active
+MP00267,ANN,Annuity,US02,US Group,50,active
+MP00268,LTC,Long-Term Care,US01,US Individual,51,active
+MP00269,TERM,Term Life,CA01,Canada Individual,52,active
+MP00270,WL,Whole Life,US02,US Group,53,active
+MP00271,ANN,Annuity,US01,US Individual,54,active
+MP00272,LTC,Long-Term Care,CA01,Canada Individual,55,active
+MP00273,TERM,Term Life,US02,US Group,56,active
+MP00274,WL,Whole Life,US01,US Individual,57,active
+MP00275,ANN,Annuity,CA01,Canada Individual,58,active
+MP00276,LTC,Long-Term Care,US02,US Group,59,active
+MP00277,TERM,Term Life,US01,US Individual,60,active
+MP00278,WL,Whole Life,CA01,Canada Individual,61,active
+MP00279,ANN,Annuity,US02,US Group,62,active
+MP00280,LTC,Long-Term Care,US01,US Individual,63,active
+MP00281,TERM,Term Life,CA01,Canada Individual,64,active
+MP00282,WL,Whole Life,US02,US Group,65,active
+MP00283,ANN,Annuity,US01,US Individual,66,active
+MP00284,LTC,Long-Term Care,CA01,Canada Individual,67,active
+MP00285,TERM,Term Life,US02,US Group,68,active
+MP00286,WL,Whole Life,US01,US Individual,69,active
+MP00287,ANN,Annuity,CA01,Canada Individual,70,active
+MP00288,LTC,Long-Term Care,US02,US Group,71,active
+MP00289,TERM,Term Life,US01,US Individual,72,active
+MP00290,WL,Whole Life,CA01,Canada Individual,73,active
+MP00291,ANN,Annuity,US02,US Group,74,active
+MP00292,LTC,Long-Term Care,US01,US Individual,75,active
+MP00293,TERM,Term Life,CA01,Canada Individual,76,active
+MP00294,WL,Whole Life,US02,US Group,35,active
+MP00295,ANN,Annuity,US01,US Individual,36,active
+MP00296,LTC,Long-Term Care,CA01,Canada Individual,37,active
+MP00297,TERM,Term Life,US02,US Group,38,active
+MP00298,WL,Whole Life,US01,US Individual,39,active
+MP00299,ANN,Annuity,CA01,Canada Individual,40,active
+MP00300,LTC,Long-Term Care,US02,US Group,41,active
+MP00301,TERM,Term Life,US01,US Individual,42,active
+MP00302,WL,Whole Life,CA01,Canada Individual,43,active
+MP00303,ANN,Annuity,US02,US Group,44,active
+MP00304,LTC,Long-Term Care,US01,US Individual,45,active
+MP00305,TERM,Term Life,CA01,Canada Individual,46,active
+MP00306,WL,Whole Life,US02,US Group,47,active
+MP00307,ANN,Annuity,US01,US Individual,48,active
+MP00308,LTC,Long-Term Care,CA01,Canada Individual,49,active
+MP00309,TERM,Term Life,US02,US Group,50,active
+MP00310,WL,Whole Life,US01,US Individual,51,active
+MP00311,ANN,Annuity,CA01,Canada Individual,52,active
+MP00312,LTC,Long-Term Care,US02,US Group,53,active
+MP00313,TERM,Term Life,US01,US Individual,54,active
+MP00314,WL,Whole Life,CA01,Canada Individual,55,active
+MP00315,ANN,Annuity,US02,US Group,56,active
+MP00316,LTC,Long-Term Care,US01,US Individual,57,active
+MP00317,TERM,Term Life,CA01,Canada Individual,58,active
+MP00318,WL,Whole Life,US02,US Group,59,active
+MP00319,ANN,Annuity,US01,US Individual,60,active
+MP00320,LTC,Long-Term Care,CA01,Canada Individual,61,active
+MP00321,TERM,Term Life,US02,US Group,62,active
+MP00322,WL,Whole Life,US01,US Individual,63,active
+MP00323,ANN,Annuity,CA01,Canada Individual,64,active
+MP00324,LTC,Long-Term Care,US02,US Group,65,active
+MP00325,TERM,Term Life,US01,US Individual,66,active
+MP00326,WL,Whole Life,CA01,Canada Individual,67,active
+MP00327,ANN,Annuity,US02,US Group,68,active
+MP00328,LTC,Long-Term Care,US01,US Individual,69,active
+MP00329,TERM,Term Life,CA01,Canada Individual,70,active
+MP00330,WL,Whole Life,US02,US Group,71,active
+MP00331,ANN,Annuity,US01,US Individual,72,active
+MP00332,LTC,Long-Term Care,CA01,Canada Individual,73,active
+MP00333,TERM,Term Life,US02,US Group,74,active
+MP00334,WL,Whole Life,US01,US Individual,75,active
+MP00335,ANN,Annuity,CA01,Canada Individual,76,active
+MP00336,LTC,Long-Term Care,US02,US Group,35,active
+MP00337,TERM,Term Life,US01,US Individual,36,active
+MP00338,WL,Whole Life,CA01,Canada Individual,37,active
+MP00339,ANN,Annuity,US02,US Group,38,active
+MP00340,LTC,Long-Term Care,US01,US Individual,39,active
+MP00341,TERM,Term Life,CA01,Canada Individual,40,active
+MP00342,WL,Whole Life,US02,US Group,41,active
+MP00343,ANN,Annuity,US01,US Individual,42,active
+MP00344,LTC,Long-Term Care,CA01,Canada Individual,43,active
+MP00345,TERM,Term Life,US02,US Group,44,active
+MP00346,WL,Whole Life,US01,US Individual,45,active
+MP00347,ANN,Annuity,CA01,Canada Individual,46,active
+MP00348,LTC,Long-Term Care,US02,US Group,47,active
+MP00349,TERM,Term Life,US01,US Individual,48,active
+MP00350,WL,Whole Life,CA01,Canada Individual,49,active
+MP00351,ANN,Annuity,US02,US Group,50,active
+MP00352,LTC,Long-Term Care,US01,US Individual,51,active
+MP00353,TERM,Term Life,CA01,Canada Individual,52,active
+MP00354,WL,Whole Life,US02,US Group,53,active
+MP00355,ANN,Annuity,US01,US Individual,54,active
+MP00356,LTC,Long-Term Care,CA01,Canada Individual,55,active
+MP00357,TERM,Term Life,US02,US Group,56,active
+MP00358,WL,Whole Life,US01,US Individual,57,active
+MP00359,ANN,Annuity,CA01,Canada Individual,58,active
+MP00360,LTC,Long-Term Care,US02,US Group,59,active
+MP00361,TERM,Term Life,US01,US Individual,60,active
+MP00362,WL,Whole Life,CA01,Canada Individual,61,active
+MP00363,ANN,Annuity,US02,US Group,62,active
+MP00364,LTC,Long-Term Care,US01,US Individual,63,active
+MP00365,TERM,Term Life,CA01,Canada Individual,64,active
+MP00366,WL,Whole Life,US02,US Group,65,active
+MP00367,ANN,Annuity,US01,US Individual,66,active
+MP00368,LTC,Long-Term Care,CA01,Canada Individual,67,active
+MP00369,TERM,Term Life,US02,US Group,68,active
+MP00370,WL,Whole Life,US01,US Individual,69,active
+MP00371,ANN,Annuity,CA01,Canada Individual,70,active
+MP00372,LTC,Long-Term Care,US02,US Group,71,active
+MP00373,TERM,Term Life,US01,US Individual,72,active
+MP00374,WL,Whole Life,CA01,Canada Individual,73,active
+MP00375,ANN,Annuity,US02,US Group,74,active
+MP00376,LTC,Long-Term Care,US01,US Individual,75,active
+MP00377,TERM,Term Life,CA01,Canada Individual,76,active
+MP00378,WL,Whole Life,US02,US Group,35,active
+MP00379,ANN,Annuity,US01,US Individual,36,active
+MP00380,LTC,Long-Term Care,CA01,Canada Individual,37,active
+MP00381,TERM,Term Life,US02,US Group,38,active
+MP00382,WL,Whole Life,US01,US Individual,39,active
+MP00383,ANN,Annuity,CA01,Canada Individual,40,active
+MP00384,LTC,Long-Term Care,US02,US Group,41,active
+MP00385,TERM,Term Life,US01,US Individual,42,active
+MP00386,WL,Whole Life,CA01,Canada Individual,43,active
+MP00387,ANN,Annuity,US02,US Group,44,active
+MP00388,LTC,Long-Term Care,US01,US Individual,45,active
+MP00389,TERM,Term Life,CA01,Canada Individual,46,active
+MP00390,WL,Whole Life,US02,US Group,47,active
+MP00391,ANN,Annuity,US01,US Individual,48,active
+MP00392,LTC,Long-Term Care,CA01,Canada Individual,49,active
+MP00393,TERM,Term Life,US02,US Group,50,active
+MP00394,WL,Whole Life,US01,US Individual,51,active
+MP00395,ANN,Annuity,CA01,Canada Individual,52,active
+MP00396,LTC,Long-Term Care,US02,US Group,53,active
+MP00397,TERM,Term Life,US01,US Individual,54,active
+MP00398,WL,Whole Life,CA01,Canada Individual,55,active
+MP00399,ANN,Annuity,US02,US Group,56,active
+MP00400,LTC,Long-Term Care,US01,US Individual,57,active
+MP00401,TERM,Term Life,CA01,Canada Individual,58,active
+MP00402,WL,Whole Life,US02,US Group,59,active
+MP00403,ANN,Annuity,US01,US Individual,60,active
+MP00404,LTC,Long-Term Care,CA01,Canada Individual,61,active
+MP00405,TERM,Term Life,US02,US Group,62,active
+MP00406,WL,Whole Life,US01,US Individual,63,active
+MP00407,ANN,Annuity,CA01,Canada Individual,64,active
+MP00408,LTC,Long-Term Care,US02,US Group,65,active
+MP00409,TERM,Term Life,US01,US Individual,66,active
+MP00410,WL,Whole Life,CA01,Canada Individual,67,active
+MP00411,ANN,Annuity,US02,US Group,68,active
+MP00412,LTC,Long-Term Care,US01,US Individual,69,active
+MP00413,TERM,Term Life,CA01,Canada Individual,70,active
+MP00414,WL,Whole Life,US02,US Group,71,active
+MP00415,ANN,Annuity,US01,US Individual,72,active
+MP00416,LTC,Long-Term Care,CA01,Canada Individual,73,active
+MP00417,TERM,Term Life,US02,US Group,74,active
+MP00418,WL,Whole Life,US01,US Individual,75,active
+MP00419,ANN,Annuity,CA01,Canada Individual,76,active
+MP00420,LTC,Long-Term Care,US02,US Group,35,active
+MP00421,TERM,Term Life,US01,US Individual,36,active
+MP00422,WL,Whole Life,CA01,Canada Individual,37,active
+MP00423,ANN,Annuity,US02,US Group,38,active
+MP00424,LTC,Long-Term Care,US01,US Individual,39,active
+MP00425,TERM,Term Life,CA01,Canada Individual,40,active
+MP00426,WL,Whole Life,US02,US Group,41,active
+MP00427,ANN,Annuity,US01,US Individual,42,active
+MP00428,LTC,Long-Term Care,CA01,Canada Individual,43,active
+MP00429,TERM,Term Life,US02,US Group,44,active
+MP00430,WL,Whole Life,US01,US Individual,45,active
+MP00431,ANN,Annuity,CA01,Canada Individual,46,active
+MP00432,LTC,Long-Term Care,US02,US Group,47,active
+MP00433,TERM,Term Life,US01,US Individual,48,active
+MP00434,WL,Whole Life,CA01,Canada Individual,49,active
+MP00435,ANN,Annuity,US02,US Group,50,active
+MP00436,LTC,Long-Term Care,US01,US Individual,51,active
+MP00437,TERM,Term Life,CA01,Canada Individual,52,active
+MP00438,WL,Whole Life,US02,US Group,53,active
+MP00439,ANN,Annuity,US01,US Individual,54,active
+MP00440,LTC,Long-Term Care,CA01,Canada Individual,55,active
+MP00441,TERM,Term Life,US02,US Group,56,active
+MP00442,WL,Whole Life,US01,US Individual,57,active
+MP00443,ANN,Annuity,CA01,Canada Individual,58,active
+MP00444,LTC,Long-Term Care,US02,US Group,59,active
+MP00445,TERM,Term Life,US01,US Individual,60,active
+MP00446,WL,Whole Life,CA01,Canada Individual,61,active
+MP00447,ANN,Annuity,US02,US Group,62,active
+MP00448,LTC,Long-Term Care,US01,US Individual,63,active
+MP00449,TERM,Term Life,CA01,Canada Individual,64,active
+MP00450,WL,Whole Life,US02,US Group,65,active
+MP00451,ANN,Annuity,US01,US Individual,66,active
+MP00452,LTC,Long-Term Care,CA01,Canada Individual,67,active
+MP00453,TERM,Term Life,US02,US Group,68,active
+MP00454,WL,Whole Life,US01,US Individual,69,active
+MP00455,ANN,Annuity,CA01,Canada Individual,70,active
+MP00456,LTC,Long-Term Care,US02,US Group,71,active
+MP00457,TERM,Term Life,US01,US Individual,72,active
+MP00458,WL,Whole Life,CA01,Canada Individual,73,active
+MP00459,ANN,Annuity,US02,US Group,74,active
+MP00460,LTC,Long-Term Care,US01,US Individual,75,active
+MP00461,TERM,Term Life,CA01,Canada Individual,76,active
+MP00462,WL,Whole Life,US02,US Group,35,active
+MP00463,ANN,Annuity,US01,US Individual,36,active
+MP00464,LTC,Long-Term Care,CA01,Canada Individual,37,active
+MP00465,TERM,Term Life,US02,US Group,38,active
+MP00466,WL,Whole Life,US01,US Individual,39,active
+MP00467,ANN,Annuity,CA01,Canada Individual,40,active
+MP00468,LTC,Long-Term Care,US02,US Group,41,active
+MP00469,TERM,Term Life,US01,US Individual,42,active
+MP00470,WL,Whole Life,CA01,Canada Individual,43,active
+MP00471,ANN,Annuity,US02,US Group,44,active
+MP00472,LTC,Long-Term Care,US01,US Individual,45,active
+MP00473,TERM,Term Life,CA01,Canada Individual,46,active
+MP00474,WL,Whole Life,US02,US Group,47,active
+MP00475,ANN,Annuity,US01,US Individual,48,active
+MP00476,LTC,Long-Term Care,CA01,Canada Individual,49,active
+MP00477,TERM,Term Life,US02,US Group,50,active
+MP00478,WL,Whole Life,US01,US Individual,51,active
+MP00479,ANN,Annuity,CA01,Canada Individual,52,active
+MP00480,LTC,Long-Term Care,US02,US Group,53,active
+MP00481,TERM,Term Life,US01,US Individual,54,active
+MP00482,WL,Whole Life,CA01,Canada Individual,55,active
+MP00483,ANN,Annuity,US02,US Group,56,active
+MP00484,LTC,Long-Term Care,US01,US Individual,57,active
+MP00485,TERM,Term Life,CA01,Canada Individual,58,active
+MP00486,WL,Whole Life,US02,US Group,59,active
+MP00487,ANN,Annuity,US01,US Individual,60,active
+MP00488,LTC,Long-Term Care,CA01,Canada Individual,61,active
+MP00489,TERM,Term Life,US02,US Group,62,active
+MP00490,WL,Whole Life,US01,US Individual,63,active
+MP00491,ANN,Annuity,CA01,Canada Individual,64,active
+MP00492,LTC,Long-Term Care,US02,US Group,65,active
+MP00493,TERM,Term Life,US01,US Individual,66,active
+MP00494,WL,Whole Life,CA01,Canada Individual,67,active
+MP00495,ANN,Annuity,US02,US Group,68,active
+MP00496,LTC,Long-Term Care,US01,US Individual,69,active
+MP00497,TERM,Term Life,CA01,Canada Individual,70,active
+MP00498,WL,Whole Life,US02,US Group,71,active
+MP00499,ANN,Annuity,US01,US Individual,72,active
+MP00500,LTC,Long-Term Care,CA01,Canada Individual,73,active
+MP00501,TERM,Term Life,US02,US Group,74,active
+MP00502,WL,Whole Life,US01,US Individual,75,active
+MP00503,ANN,Annuity,CA01,Canada Individual,76,active
+MP00504,LTC,Long-Term Care,US02,US Group,35,active
+MP00505,TERM,Term Life,US01,US Individual,36,active
+MP00506,WL,Whole Life,CA01,Canada Individual,37,active
+MP00507,ANN,Annuity,US02,US Group,38,active
+MP00508,LTC,Long-Term Care,US01,US Individual,39,active
+MP00509,TERM,Term Life,CA01,Canada Individual,40,active
+MP00510,WL,Whole Life,US02,US Group,41,active
+MP00511,ANN,Annuity,US01,US Individual,42,active
+MP00512,LTC,Long-Term Care,CA01,Canada Individual,43,active
+MP00513,TERM,Term Life,US02,US Group,44,active
+MP00514,WL,Whole Life,US01,US Individual,45,active
+MP00515,ANN,Annuity,CA01,Canada Individual,46,active
+MP00516,LTC,Long-Term Care,US02,US Group,47,active
+MP00517,TERM,Term Life,US01,US Individual,48,active
+MP00518,WL,Whole Life,CA01,Canada Individual,49,active
+MP00519,ANN,Annuity,US02,US Group,50,active
+MP00520,LTC,Long-Term Care,US01,US Individual,51,active
+MP00521,TERM,Term Life,CA01,Canada Individual,52,active
+MP00522,WL,Whole Life,US02,US Group,53,active
+MP00523,ANN,Annuity,US01,US Individual,54,active
+MP00524,LTC,Long-Term Care,CA01,Canada Individual,55,active
+MP00525,TERM,Term Life,US02,US Group,56,active
+MP00526,WL,Whole Life,US01,US Individual,57,active
+MP00527,ANN,Annuity,CA01,Canada Individual,58,active
+MP00528,LTC,Long-Term Care,US02,US Group,59,active
+MP00529,TERM,Term Life,US01,US Individual,60,active
+MP00530,WL,Whole Life,CA01,Canada Individual,61,active
+MP00531,ANN,Annuity,US02,US Group,62,active
+MP00532,LTC,Long-Term Care,US01,US Individual,63,active
+MP00533,TERM,Term Life,CA01,Canada Individual,64,active
+MP00534,WL,Whole Life,US02,US Group,65,active
+MP00535,ANN,Annuity,US01,US Individual,66,active
+MP00536,LTC,Long-Term Care,CA01,Canada Individual,67,active
+MP00537,TERM,Term Life,US02,US Group,68,active
+MP00538,WL,Whole Life,US01,US Individual,69,active
+MP00539,ANN,Annuity,CA01,Canada Individual,70,active
+MP00540,LTC,Long-Term Care,US02,US Group,71,active
+MP00541,TERM,Term Life,US01,US Individual,72,active
+MP00542,WL,Whole Life,CA01,Canada Individual,73,active
+MP00543,ANN,Annuity,US02,US Group,74,active
+MP00544,LTC,Long-Term Care,US01,US Individual,75,active
+MP00545,TERM,Term Life,CA01,Canada Individual,76,active
+MP00546,WL,Whole Life,US02,US Group,35,active
+MP00547,ANN,Annuity,US01,US Individual,36,active
+MP00548,LTC,Long-Term Care,CA01,Canada Individual,37,active
+MP00549,TERM,Term Life,US02,US Group,38,active
+MP00550,WL,Whole Life,US01,US Individual,39,active
+MP00551,ANN,Annuity,CA01,Canada Individual,40,active
+MP00552,LTC,Long-Term Care,US02,US Group,41,active
+MP00553,TERM,Term Life,US01,US Individual,42,active
+MP00554,WL,Whole Life,CA01,Canada Individual,43,active
+MP00555,ANN,Annuity,US02,US Group,44,active
+MP00556,LTC,Long-Term Care,US01,US Individual,45,active
+MP00557,TERM,Term Life,CA01,Canada Individual,46,active
+MP00558,WL,Whole Life,US02,US Group,47,active
+MP00559,ANN,Annuity,US01,US Individual,48,active
+MP00560,LTC,Long-Term Care,CA01,Canada Individual,49,active
+MP00561,TERM,Term Life,US02,US Group,50,active
+MP00562,WL,Whole Life,US01,US Individual,51,active
+MP00563,ANN,Annuity,CA01,Canada Individual,52,active
+MP00564,LTC,Long-Term Care,US02,US Group,53,active
+MP00565,TERM,Term Life,US01,US Individual,54,active
+MP00566,WL,Whole Life,CA01,Canada Individual,55,active
+MP00567,ANN,Annuity,US02,US Group,56,active
+MP00568,LTC,Long-Term Care,US01,US Individual,57,active
+MP00569,TERM,Term Life,CA01,Canada Individual,58,active
+MP00570,WL,Whole Life,US02,US Group,59,active
+MP00571,ANN,Annuity,US01,US Individual,60,active
+MP00572,LTC,Long-Term Care,CA01,Canada Individual,61,active
+MP00573,TERM,Term Life,US02,US Group,62,active
+MP00574,WL,Whole Life,US01,US Individual,63,active
+MP00575,ANN,Annuity,CA01,Canada Individual,64,active
+MP00576,LTC,Long-Term Care,US02,US Group,65,active
+MP00577,TERM,Term Life,US01,US Individual,66,active
+MP00578,WL,Whole Life,CA01,Canada Individual,67,active
+MP00579,ANN,Annuity,US02,US Group,68,active
+MP00580,LTC,Long-Term Care,US01,US Individual,69,active
+MP00581,TERM,Term Life,CA01,Canada Individual,70,active
+MP00582,WL,Whole Life,US02,US Group,71,active
+MP00583,ANN,Annuity,US01,US Individual,72,active
+MP00584,LTC,Long-Term Care,CA01,Canada Individual,73,active
+MP00585,TERM,Term Life,US02,US Group,74,active
+MP00586,WL,Whole Life,US01,US Individual,75,active
+MP00587,ANN,Annuity,CA01,Canada Individual,76,active
+MP00588,LTC,Long-Term Care,US02,US Group,35,active
+MP00589,TERM,Term Life,US01,US Individual,36,active
+MP00590,WL,Whole Life,CA01,Canada Individual,37,active
+MP00591,ANN,Annuity,US02,US Group,38,active
+MP00592,LTC,Long-Term Care,US01,US Individual,39,active
+MP00593,TERM,Term Life,CA01,Canada Individual,40,active
+MP00594,WL,Whole Life,US02,US Group,41,active
+MP00595,ANN,Annuity,US01,US Individual,42,active
+MP00596,LTC,Long-Term Care,CA01,Canada Individual,43,active
+MP00597,TERM,Term Life,US02,US Group,44,active
+MP00598,WL,Whole Life,US01,US Individual,45,active
+MP00599,ANN,Annuity,CA01,Canada Individual,46,active
+MP00600,LTC,Long-Term Care,US02,US Group,47,active
+MP00601,TERM,Term Life,US01,US Individual,48,active
+MP00602,WL,Whole Life,CA01,Canada Individual,49,active
+MP00603,ANN,Annuity,US02,US Group,50,active
+MP00604,LTC,Long-Term Care,US01,US Individual,51,active
+MP00605,TERM,Term Life,CA01,Canada Individual,52,active
+MP00606,WL,Whole Life,US02,US Group,53,active
+MP00607,ANN,Annuity,US01,US Individual,54,active
+MP00608,LTC,Long-Term Care,CA01,Canada Individual,55,active
+MP00609,TERM,Term Life,US02,US Group,56,active
+MP00610,WL,Whole Life,US01,US Individual,57,active
+MP00611,ANN,Annuity,CA01,Canada Individual,58,active
+MP00612,LTC,Long-Term Care,US02,US Group,59,active
+MP00613,TERM,Term Life,US01,US Individual,60,active
+MP00614,WL,Whole Life,CA01,Canada Individual,61,active
+MP00615,ANN,Annuity,US02,US Group,62,active
+MP00616,LTC,Long-Term Care,US01,US Individual,63,active
+MP00617,TERM,Term Life,CA01,Canada Individual,64,active
+MP00618,WL,Whole Life,US02,US Group,65,active
+MP00619,ANN,Annuity,US01,US Individual,66,active
+MP00620,LTC,Long-Term Care,CA01,Canada Individual,67,active
+MP00621,TERM,Term Life,US02,US Group,68,active
+MP00622,WL,Whole Life,US01,US Individual,69,active
+MP00623,ANN,Annuity,CA01,Canada Individual,70,active
+MP00624,LTC,Long-Term Care,US02,US Group,71,active
+MP00625,TERM,Term Life,US01,US Individual,72,active
+MP00626,WL,Whole Life,CA01,Canada Individual,73,active
+MP00627,ANN,Annuity,US02,US Group,74,active
+MP00628,LTC,Long-Term Care,US01,US Individual,75,active
+MP00629,TERM,Term Life,CA01,Canada Individual,76,active
+MP00630,WL,Whole Life,US02,US Group,35,active
+MP00631,ANN,Annuity,US01,US Individual,36,active
+MP00632,LTC,Long-Term Care,CA01,Canada Individual,37,active
+MP00633,TERM,Term Life,US02,US Group,38,active
+MP00634,WL,Whole Life,US01,US Individual,39,active
+MP00635,ANN,Annuity,CA01,Canada Individual,40,active
+MP00636,LTC,Long-Term Care,US02,US Group,41,active
+MP00637,TERM,Term Life,US01,US Individual,42,active
+MP00638,WL,Whole Life,CA01,Canada Individual,43,active
+MP00639,ANN,Annuity,US02,US Group,44,active
+MP00640,LTC,Long-Term Care,US01,US Individual,45,active
+MP00641,TERM,Term Life,CA01,Canada Individual,46,active
+MP00642,WL,Whole Life,US02,US Group,47,active
+MP00643,ANN,Annuity,US01,US Individual,48,active
+MP00644,LTC,Long-Term Care,CA01,Canada Individual,49,active
+MP00645,TERM,Term Life,US02,US Group,50,active
+MP00646,WL,Whole Life,US01,US Individual,51,active
+MP00647,ANN,Annuity,CA01,Canada Individual,52,active
+MP00648,LTC,Long-Term Care,US02,US Group,53,active
+MP00649,TERM,Term Life,US01,US Individual,54,active
+MP00650,WL,Whole Life,CA01,Canada Individual,55,active
+MP00651,ANN,Annuity,US02,US Group,56,active
+MP00652,LTC,Long-Term Care,US01,US Individual,57,active
+MP00653,TERM,Term Life,CA01,Canada Individual,58,active
+MP00654,WL,Whole Life,US02,US Group,59,active
+MP00655,ANN,Annuity,US01,US Individual,60,active
+MP00656,LTC,Long-Term Care,CA01,Canada Individual,61,active
+MP00657,TERM,Term Life,US02,US Group,62,active
+MP00658,WL,Whole Life,US01,US Individual,63,active
+MP00659,ANN,Annuity,CA01,Canada Individual,64,active
+MP00660,LTC,Long-Term Care,US02,US Group,65,active
+MP00661,TERM,Term Life,US01,US Individual,66,active
+MP00662,WL,Whole Life,CA01,Canada Individual,67,active
+MP00663,ANN,Annuity,US02,US Group,68,active
+MP00664,LTC,Long-Term Care,US01,US Individual,69,active
+MP00665,TERM,Term Life,CA01,Canada Individual,70,active
+MP00666,WL,Whole Life,US02,US Group,71,active
+MP00667,ANN,Annuity,US01,US Individual,72,active
+MP00668,LTC,Long-Term Care,CA01,Canada Individual,73,active
+MP00669,TERM,Term Life,US02,US Group,74,active
+MP00670,WL,Whole Life,US01,US Individual,75,active
+MP00671,ANN,Annuity,CA01,Canada Individual,76,active
+MP00672,LTC,Long-Term Care,US02,US Group,35,active
+MP00673,TERM,Term Life,US01,US Individual,36,active
+MP00674,WL,Whole Life,CA01,Canada Individual,37,active
+MP00675,ANN,Annuity,US02,US Group,38,active
+MP00676,LTC,Long-Term Care,US01,US Individual,39,active
+MP00677,TERM,Term Life,CA01,Canada Individual,40,active
+MP00678,WL,Whole Life,US02,US Group,41,active
+MP00679,ANN,Annuity,US01,US Individual,42,active
+MP00680,LTC,Long-Term Care,CA01,Canada Individual,43,active
+MP00681,TERM,Term Life,US02,US Group,44,active
+MP00682,WL,Whole Life,US01,US Individual,45,active
+MP00683,ANN,Annuity,CA01,Canada Individual,46,active
+MP00684,LTC,Long-Term Care,US02,US Group,47,active
+MP00685,TERM,Term Life,US01,US Individual,48,active
+MP00686,WL,Whole Life,CA01,Canada Individual,49,active
+MP00687,ANN,Annuity,US02,US Group,50,active
+MP00688,LTC,Long-Term Care,US01,US Individual,51,active
+MP00689,TERM,Term Life,CA01,Canada Individual,52,active
+MP00690,WL,Whole Life,US02,US Group,53,active
+MP00691,ANN,Annuity,US01,US Individual,54,active
+MP00692,LTC,Long-Term Care,CA01,Canada Individual,55,active
+MP00693,TERM,Term Life,US02,US Group,56,active
+MP00694,WL,Whole Life,US01,US Individual,57,active
+MP00695,ANN,Annuity,CA01,Canada Individual,58,active
+MP00696,LTC,Long-Term Care,US02,US Group,59,active
+MP00697,TERM,Term Life,US01,US Individual,60,active
+MP00698,WL,Whole Life,CA01,Canada Individual,61,active
+MP00699,ANN,Annuity,US02,US Group,62,active
+MP00700,LTC,Long-Term Care,US01,US Individual,63,active
+MP00701,TERM,Term Life,CA01,Canada Individual,64,active
+MP00702,WL,Whole Life,US02,US Group,65,active
+MP00703,ANN,Annuity,US01,US Individual,66,active
+MP00704,LTC,Long-Term Care,CA01,Canada Individual,67,active
+MP00705,TERM,Term Life,US02,US Group,68,active
+MP00706,WL,Whole Life,US01,US Individual,69,active
+MP00707,ANN,Annuity,CA01,Canada Individual,70,active
+MP00708,LTC,Long-Term Care,US02,US Group,71,active
+MP00709,TERM,Term Life,US01,US Individual,72,active
+MP00710,WL,Whole Life,CA01,Canada Individual,73,active
+MP00711,ANN,Annuity,US02,US Group,74,active
+MP00712,LTC,Long-Term Care,US01,US Individual,75,active
+MP00713,TERM,Term Life,CA01,Canada Individual,76,active
+MP00714,WL,Whole Life,US02,US Group,35,active
+MP00715,ANN,Annuity,US01,US Individual,36,active
+MP00716,LTC,Long-Term Care,CA01,Canada Individual,37,active
+MP00717,TERM,Term Life,US02,US Group,38,active
+MP00718,WL,Whole Life,US01,US Individual,39,active
+MP00719,ANN,Annuity,CA01,Canada Individual,40,active
+MP00720,LTC,Long-Term Care,US02,US Group,41,active
+MP00721,TERM,Term Life,US01,US Individual,42,active
+MP00722,WL,Whole Life,CA01,Canada Individual,43,active
+MP00723,ANN,Annuity,US02,US Group,44,active
+MP00724,LTC,Long-Term Care,US01,US Individual,45,active
+MP00725,TERM,Term Life,CA01,Canada Individual,46,active
+MP00726,WL,Whole Life,US02,US Group,47,active
+MP00727,ANN,Annuity,US01,US Individual,48,active
+MP00728,LTC,Long-Term Care,CA01,Canada Individual,49,active
+MP00729,TERM,Term Life,US02,US Group,50,active
+MP00730,WL,Whole Life,US01,US Individual,51,active
+MP00731,ANN,Annuity,CA01,Canada Individual,52,active
+MP00732,LTC,Long-Term Care,US02,US Group,53,active
+MP00733,TERM,Term Life,US01,US Individual,54,active
+MP00734,WL,Whole Life,CA01,Canada Individual,55,active
+MP00735,ANN,Annuity,US02,US Group,56,active
+MP00736,LTC,Long-Term Care,US01,US Individual,57,active
+MP00737,TERM,Term Life,CA01,Canada Individual,58,active
+MP00738,WL,Whole Life,US02,US Group,59,active
+MP00739,ANN,Annuity,US01,US Individual,60,active
+MP00740,LTC,Long-Term Care,CA01,Canada Individual,61,active
+MP00741,TERM,Term Life,US02,US Group,62,active
+MP00742,WL,Whole Life,US01,US Individual,63,active
+MP00743,ANN,Annuity,CA01,Canada Individual,64,active
+MP00744,LTC,Long-Term Care,US02,US Group,65,active
+MP00745,TERM,Term Life,US01,US Individual,66,active
+MP00746,WL,Whole Life,CA01,Canada Individual,67,active
+MP00747,ANN,Annuity,US02,US Group,68,active
+MP00748,LTC,Long-Term Care,US01,US Individual,69,active
+MP00749,TERM,Term Life,CA01,Canada Individual,70,active
+MP00750,WL,Whole Life,US02,US Group,71,active
+MP00751,ANN,Annuity,US01,US Individual,72,active
+MP00752,LTC,Long-Term Care,CA01,Canada Individual,73,active
+MP00753,TERM,Term Life,US02,US Group,74,active
+MP00754,WL,Whole Life,US01,US Individual,75,active
+MP00755,ANN,Annuity,CA01,Canada Individual,76,active
+MP00756,LTC,Long-Term Care,US02,US Group,35,active
+MP00757,TERM,Term Life,US01,US Individual,36,active
+MP00758,WL,Whole Life,CA01,Canada Individual,37,active
+MP00759,ANN,Annuity,US02,US Group,38,active
+MP00760,LTC,Long-Term Care,US01,US Individual,39,active
+MP00761,TERM,Term Life,CA01,Canada Individual,40,active
+MP00762,WL,Whole Life,US02,US Group,41,active
+MP00763,ANN,Annuity,US01,US Individual,42,active
+MP00764,LTC,Long-Term Care,CA01,Canada Individual,43,active
+MP00765,TERM,Term Life,US02,US Group,44,active
+MP00766,WL,Whole Life,US01,US Individual,45,active
+MP00767,ANN,Annuity,CA01,Canada Individual,46,active
+MP00768,LTC,Long-Term Care,US02,US Group,47,active
+MP00769,TERM,Term Life,US01,US Individual,48,active
+MP00770,WL,Whole Life,CA01,Canada Individual,49,active
+MP00771,ANN,Annuity,US02,US Group,50,active
+MP00772,LTC,Long-Term Care,US01,US Individual,51,active
+MP00773,TERM,Term Life,CA01,Canada Individual,52,active
+MP00774,WL,Whole Life,US02,US Group,53,active
+MP00775,ANN,Annuity,US01,US Individual,54,active
+MP00776,LTC,Long-Term Care,CA01,Canada Individual,55,active
+MP00777,TERM,Term Life,US02,US Group,56,active
+MP00778,WL,Whole Life,US01,US Individual,57,active
+MP00779,ANN,Annuity,CA01,Canada Individual,58,active
+MP00780,LTC,Long-Term Care,US02,US Group,59,active
+MP00781,TERM,Term Life,US01,US Individual,60,active
+MP00782,WL,Whole Life,CA01,Canada Individual,61,active
+MP00783,ANN,Annuity,US02,US Group,62,active
+MP00784,LTC,Long-Term Care,US01,US Individual,63,active
+MP00785,TERM,Term Life,CA01,Canada Individual,64,active
+MP00786,WL,Whole Life,US02,US Group,65,active
+MP00787,ANN,Annuity,US01,US Individual,66,active
+MP00788,LTC,Long-Term Care,CA01,Canada Individual,67,active
+MP00789,TERM,Term Life,US02,US Group,68,active
+MP00790,WL,Whole Life,US01,US Individual,69,active
+MP00791,ANN,Annuity,CA01,Canada Individual,70,active
+MP00792,LTC,Long-Term Care,US02,US Group,71,active
+MP00793,TERM,Term Life,US01,US Individual,72,active
+MP00794,WL,Whole Life,CA01,Canada Individual,73,active
+MP00795,ANN,Annuity,US02,US Group,74,active
+MP00796,LTC,Long-Term Care,US01,US Individual,75,active
+MP00797,TERM,Term Life,CA01,Canada Individual,76,active
+MP00798,WL,Whole Life,US02,US Group,35,active
+MP00799,ANN,Annuity,US01,US Individual,36,active
+MP00800,LTC,Long-Term Care,CA01,Canada Individual,37,active
+MP00801,TERM,Term Life,US02,US Group,38,active
+MP00802,WL,Whole Life,US01,US Individual,39,active
+MP00803,ANN,Annuity,CA01,Canada Individual,40,active
+MP00804,LTC,Long-Term Care,US02,US Group,41,active
+MP00805,TERM,Term Life,US01,US Individual,42,active
+MP00806,WL,Whole Life,CA01,Canada Individual,43,active
+MP00807,ANN,Annuity,US02,US Group,44,active
+MP00808,LTC,Long-Term Care,US01,US Individual,45,active
+MP00809,TERM,Term Life,CA01,Canada Individual,46,active
+MP00810,WL,Whole Life,US02,US Group,47,active
+MP00811,ANN,Annuity,US01,US Individual,48,active
+MP00812,LTC,Long-Term Care,CA01,Canada Individual,49,active
+MP00813,TERM,Term Life,US02,US Group,50,active
+MP00814,WL,Whole Life,US01,US Individual,51,active
+MP00815,ANN,Annuity,CA01,Canada Individual,52,active
+MP00816,LTC,Long-Term Care,US02,US Group,53,active
+MP00817,TERM,Term Life,US01,US Individual,54,active
+MP00818,WL,Whole Life,CA01,Canada Individual,55,active
+MP00819,ANN,Annuity,US02,US Group,56,active
+MP00820,LTC,Long-Term Care,US01,US Individual,57,active
+MP00821,TERM,Term Life,CA01,Canada Individual,58,active
+MP00822,WL,Whole Life,US02,US Group,59,active
+MP00823,ANN,Annuity,US01,US Individual,60,active
+MP00824,LTC,Long-Term Care,CA01,Canada Individual,61,active
+MP00825,TERM,Term Life,US02,US Group,62,active
+MP00826,WL,Whole Life,US01,US Individual,63,active
+MP00827,ANN,Annuity,CA01,Canada Individual,64,active
+MP00828,LTC,Long-Term Care,US02,US Group,65,active
+MP00829,TERM,Term Life,US01,US Individual,66,active
+MP00830,WL,Whole Life,CA01,Canada Individual,67,active
+MP00831,ANN,Annuity,US02,US Group,68,active
+MP00832,LTC,Long-Term Care,US01,US Individual,69,active
+MP00833,TERM,Term Life,CA01,Canada Individual,70,active
+MP00834,WL,Whole Life,US02,US Group,71,active
+MP00835,ANN,Annuity,US01,US Individual,72,active
+MP00836,LTC,Long-Term Care,CA01,Canada Individual,73,active
+MP00837,TERM,Term Life,US02,US Group,74,active
+MP00838,WL,Whole Life,US01,US Individual,75,active
+MP00839,ANN,Annuity,CA01,Canada Individual,76,active
+MP00840,LTC,Long-Term Care,US02,US Group,35,active
+MP00841,TERM,Term Life,US01,US Individual,36,active
+MP00842,WL,Whole Life,CA01,Canada Individual,37,active
+MP00843,ANN,Annuity,US02,US Group,38,active
+MP00844,LTC,Long-Term Care,US01,US Individual,39,active
+MP00845,TERM,Term Life,CA01,Canada Individual,40,active
+MP00846,WL,Whole Life,US02,US Group,41,active
+MP00847,ANN,Annuity,US01,US Individual,42,active
+MP00848,LTC,Long-Term Care,CA01,Canada Individual,43,active
+MP00849,TERM,Term Life,US02,US Group,44,active
+MP00850,WL,Whole Life,US01,US Individual,45,active
+MP00851,ANN,Annuity,CA01,Canada Individual,46,active
+MP00852,LTC,Long-Term Care,US02,US Group,47,active
+MP00853,TERM,Term Life,US01,US Individual,48,active
+MP00854,WL,Whole Life,CA01,Canada Individual,49,active
+MP00855,ANN,Annuity,US02,US Group,50,active
+MP00856,LTC,Long-Term Care,US01,US Individual,51,active
+MP00857,TERM,Term Life,CA01,Canada Individual,52,active
+MP00858,WL,Whole Life,US02,US Group,53,active
+MP00859,ANN,Annuity,US01,US Individual,54,active
+MP00860,LTC,Long-Term Care,CA01,Canada Individual,55,active
+MP00861,TERM,Term Life,US02,US Group,56,active
+MP00862,WL,Whole Life,US01,US Individual,57,active
+MP00863,ANN,Annuity,CA01,Canada Individual,58,active
+MP00864,LTC,Long-Term Care,US02,US Group,59,active
+MP00865,TERM,Term Life,US01,US Individual,60,active
+MP00866,WL,Whole Life,CA01,Canada Individual,61,active
+MP00867,ANN,Annuity,US02,US Group,62,active
+MP00868,LTC,Long-Term Care,US01,US Individual,63,active
+MP00869,TERM,Term Life,CA01,Canada Individual,64,active
+MP00870,WL,Whole Life,US02,US Group,65,active
+MP00871,ANN,Annuity,US01,US Individual,66,active
+MP00872,LTC,Long-Term Care,CA01,Canada Individual,67,active
+MP00873,TERM,Term Life,US02,US Group,68,active
+MP00874,WL,Whole Life,US01,US Individual,69,active
+MP00875,ANN,Annuity,CA01,Canada Individual,70,active
+MP00876,LTC,Long-Term Care,US02,US Group,71,active
+MP00877,TERM,Term Life,US01,US Individual,72,active
+MP00878,WL,Whole Life,CA01,Canada Individual,73,active
+MP00879,ANN,Annuity,US02,US Group,74,active
+MP00880,LTC,Long-Term Care,US01,US Individual,75,active
+MP00881,TERM,Term Life,CA01,Canada Individual,76,active
+MP00882,WL,Whole Life,US02,US Group,35,active
+MP00883,ANN,Annuity,US01,US Individual,36,active
+MP00884,LTC,Long-Term Care,CA01,Canada Individual,37,active
+MP00885,TERM,Term Life,US02,US Group,38,active
+MP00886,WL,Whole Life,US01,US Individual,39,active
+MP00887,ANN,Annuity,CA01,Canada Individual,40,active
+MP00888,LTC,Long-Term Care,US02,US Group,41,active
+MP00889,TERM,Term Life,US01,US Individual,42,active
+MP00890,WL,Whole Life,CA01,Canada Individual,43,active
+MP00891,ANN,Annuity,US02,US Group,44,active
+MP00892,LTC,Long-Term Care,US01,US Individual,45,active
+MP00893,TERM,Term Life,CA01,Canada Individual,46,active
+MP00894,WL,Whole Life,US02,US Group,47,active
+MP00895,ANN,Annuity,US01,US Individual,48,active
+MP00896,LTC,Long-Term Care,CA01,Canada Individual,49,active
+MP00897,TERM,Term Life,US02,US Group,50,active
+MP00898,WL,Whole Life,US01,US Individual,51,active
+MP00899,ANN,Annuity,CA01,Canada Individual,52,active
+MP00900,LTC,Long-Term Care,US02,US Group,53,active
+MP00901,TERM,Term Life,US01,US Individual,54,active
+MP00902,WL,Whole Life,CA01,Canada Individual,55,active
+MP00903,ANN,Annuity,US02,US Group,56,active
+MP00904,LTC,Long-Term Care,US01,US Individual,57,active
+MP00905,TERM,Term Life,CA01,Canada Individual,58,active
+MP00906,WL,Whole Life,US02,US Group,59,active
+MP00907,ANN,Annuity,US01,US Individual,60,active
+MP00908,LTC,Long-Term Care,CA01,Canada Individual,61,active
+MP00909,TERM,Term Life,US02,US Group,62,active
+MP00910,WL,Whole Life,US01,US Individual,63,active
+MP00911,ANN,Annuity,CA01,Canada Individual,64,active
+MP00912,LTC,Long-Term Care,US02,US Group,65,active
+MP00913,TERM,Term Life,US01,US Individual,66,active
+MP00914,WL,Whole Life,CA01,Canada Individual,67,active
+MP00915,ANN,Annuity,US02,US Group,68,active
+MP00916,LTC,Long-Term Care,US01,US Individual,69,active
+MP00917,TERM,Term Life,CA01,Canada Individual,70,active
+MP00918,WL,Whole Life,US02,US Group,71,active
+MP00919,ANN,Annuity,US01,US Individual,72,active
+MP00920,LTC,Long-Term Care,CA01,Canada Individual,73,active
+MP00921,TERM,Term Life,US02,US Group,74,active
+MP00922,WL,Whole Life,US01,US Individual,75,active
+MP00923,ANN,Annuity,CA01,Canada Individual,76,active
+MP00924,LTC,Long-Term Care,US02,US Group,35,active
+MP00925,TERM,Term Life,US01,US Individual,36,active
+MP00926,WL,Whole Life,CA01,Canada Individual,37,active
+MP00927,ANN,Annuity,US02,US Group,38,active
+MP00928,LTC,Long-Term Care,US01,US Individual,39,active
+MP00929,TERM,Term Life,CA01,Canada Individual,40,active
+MP00930,WL,Whole Life,US02,US Group,41,active
+MP00931,ANN,Annuity,US01,US Individual,42,active
+MP00932,LTC,Long-Term Care,CA01,Canada Individual,43,active
+MP00933,TERM,Term Life,US02,US Group,44,active
+MP00934,WL,Whole Life,US01,US Individual,45,active
+MP00935,ANN,Annuity,CA01,Canada Individual,46,active
+MP00936,LTC,Long-Term Care,US02,US Group,47,active
+MP00937,TERM,Term Life,US01,US Individual,48,active
+MP00938,WL,Whole Life,CA01,Canada Individual,49,active
+MP00939,ANN,Annuity,US02,US Group,50,active
+MP00940,LTC,Long-Term Care,US01,US Individual,51,active
+MP00941,TERM,Term Life,CA01,Canada Individual,52,active
+MP00942,WL,Whole Life,US02,US Group,53,active
+MP00943,ANN,Annuity,US01,US Individual,54,active
+MP00944,LTC,Long-Term Care,CA01,Canada Individual,55,active
+MP00945,TERM,Term Life,US02,US Group,56,active
+MP00946,WL,Whole Life,US01,US Individual,57,active
+MP00947,ANN,Annuity,CA01,Canada Individual,58,active
+MP00948,LTC,Long-Term Care,US02,US Group,59,active
+MP00949,TERM,Term Life,US01,US Individual,60,active
+MP00950,WL,Whole Life,CA01,Canada Individual,61,active
+MP00951,ANN,Annuity,US02,US Group,62,active
+MP00952,LTC,Long-Term Care,US01,US Individual,63,active
+MP00953,TERM,Term Life,CA01,Canada Individual,64,active
+MP00954,WL,Whole Life,US02,US Group,65,active
+MP00955,ANN,Annuity,US01,US Individual,66,active
+MP00956,LTC,Long-Term Care,CA01,Canada Individual,67,active
+MP00957,TERM,Term Life,US02,US Group,68,active
+MP00958,WL,Whole Life,US01,US Individual,69,active
+MP00959,ANN,Annuity,CA01,Canada Individual,70,active
+MP00960,LTC,Long-Term Care,US02,US Group,71,active
+MP00961,TERM,Term Life,US01,US Individual,72,active
+MP00962,WL,Whole Life,CA01,Canada Individual,73,active
+MP00963,ANN,Annuity,US02,US Group,74,active
+MP00964,LTC,Long-Term Care,US01,US Individual,75,active
+MP00965,TERM,Term Life,CA01,Canada Individual,76,active
+MP00966,WL,Whole Life,US02,US Group,35,active
+MP00967,ANN,Annuity,US01,US Individual,36,active
+MP00968,LTC,Long-Term Care,CA01,Canada Individual,37,active
+MP00969,TERM,Term Life,US02,US Group,38,active
+MP00970,WL,Whole Life,US01,US Individual,39,active
+MP00971,ANN,Annuity,CA01,Canada Individual,40,active
+MP00972,LTC,Long-Term Care,US02,US Group,41,active
+MP00973,TERM,Term Life,US01,US Individual,42,active
+MP00974,WL,Whole Life,CA01,Canada Individual,43,active
+MP00975,ANN,Annuity,US02,US Group,44,active
+MP00976,LTC,Long-Term Care,US01,US Individual,45,active
+MP00977,TERM,Term Life,CA01,Canada Individual,46,active
+MP00978,WL,Whole Life,US02,US Group,47,active
+MP00979,ANN,Annuity,US01,US Individual,48,active
+MP00980,LTC,Long-Term Care,CA01,Canada Individual,49,active
+MP00981,TERM,Term Life,US02,US Group,50,active
+MP00982,WL,Whole Life,US01,US Individual,51,active
+MP00983,ANN,Annuity,CA01,Canada Individual,52,active
+MP00984,LTC,Long-Term Care,US02,US Group,53,active
+MP00985,TERM,Term Life,US01,US Individual,54,active
+MP00986,WL,Whole Life,CA01,Canada Individual,55,active
+MP00987,ANN,Annuity,US02,US Group,56,active
+MP00988,LTC,Long-Term Care,US01,US Individual,57,active
+MP00989,TERM,Term Life,CA01,Canada Individual,58,active
+MP00990,WL,Whole Life,US02,US Group,59,active
+MP00991,ANN,Annuity,US01,US Individual,60,active
+MP00992,LTC,Long-Term Care,CA01,Canada Individual,61,active
+MP00993,TERM,Term Life,US02,US Group,62,active
+MP00994,WL,Whole Life,US01,US Individual,63,active
+MP00995,ANN,Annuity,CA01,Canada Individual,64,active
+MP00996,LTC,Long-Term Care,US02,US Group,65,active
+MP00997,TERM,Term Life,US01,US Individual,66,active
+MP00998,WL,Whole Life,CA01,Canada Individual,67,active
+MP00999,ANN,Annuity,US02,US Group,68,active
+MP01000,LTC,Long-Term Care,US01,US Individual,69,active
+MP01001,TERM,Term Life,CA01,Canada Individual,70,active
+MP01002,WL,Whole Life,US02,US Group,71,active
+MP01003,ANN,Annuity,US01,US Individual,72,active
+MP01004,LTC,Long-Term Care,CA01,Canada Individual,73,active
+MP01005,TERM,Term Life,US02,US Group,74,active
+MP01006,WL,Whole Life,US01,US Individual,75,active
+MP01007,ANN,Annuity,CA01,Canada Individual,76,active
+MP01008,LTC,Long-Term Care,US02,US Group,35,active
+MP01009,TERM,Term Life,US01,US Individual,36,active
+MP01010,WL,Whole Life,CA01,Canada Individual,37,active
+MP01011,ANN,Annuity,US02,US Group,38,active
+MP01012,LTC,Long-Term Care,US01,US Individual,39,active
+MP01013,TERM,Term Life,CA01,Canada Individual,40,active
+MP01014,WL,Whole Life,US02,US Group,41,active
+MP01015,ANN,Annuity,US01,US Individual,42,active
+MP01016,LTC,Long-Term Care,CA01,Canada Individual,43,active
+MP01017,TERM,Term Life,US02,US Group,44,active
+MP01018,WL,Whole Life,US01,US Individual,45,active
+MP01019,ANN,Annuity,CA01,Canada Individual,46,active
+MP01020,LTC,Long-Term Care,US02,US Group,47,active
+MP01021,TERM,Term Life,US01,US Individual,48,active
+MP01022,WL,Whole Life,CA01,Canada Individual,49,active
+MP01023,ANN,Annuity,US02,US Group,50,active
+MP01024,LTC,Long-Term Care,US01,US Individual,51,active
+MP01025,TERM,Term Life,CA01,Canada Individual,52,active
+MP01026,WL,Whole Life,US02,US Group,53,active
+MP01027,ANN,Annuity,US01,US Individual,54,active
+MP01028,LTC,Long-Term Care,CA01,Canada Individual,55,active
+MP01029,TERM,Term Life,US02,US Group,56,active
+MP01030,WL,Whole Life,US01,US Individual,57,active
+MP01031,ANN,Annuity,CA01,Canada Individual,58,active
+MP01032,LTC,Long-Term Care,US02,US Group,59,active
+MP01033,TERM,Term Life,US01,US Individual,60,active
+MP01034,WL,Whole Life,CA01,Canada Individual,61,active
+MP01035,ANN,Annuity,US02,US Group,62,active
+MP01036,LTC,Long-Term Care,US01,US Individual,63,active
+MP01037,TERM,Term Life,CA01,Canada Individual,64,active
+MP01038,WL,Whole Life,US02,US Group,65,active
+MP01039,ANN,Annuity,US01,US Individual,66,active
+MP01040,LTC,Long-Term Care,CA01,Canada Individual,67,active
+MP01041,TERM,Term Life,US02,US Group,68,active
+MP01042,WL,Whole Life,US01,US Individual,69,active
+MP01043,ANN,Annuity,CA01,Canada Individual,70,active
+MP01044,LTC,Long-Term Care,US02,US Group,71,active
+MP01045,TERM,Term Life,US01,US Individual,72,active
+MP01046,WL,Whole Life,CA01,Canada Individual,73,active
+MP01047,ANN,Annuity,US02,US Group,74,active
+MP01048,LTC,Long-Term Care,US01,US Individual,75,active
+MP01049,TERM,Term Life,CA01,Canada Individual,76,active
+MP01050,WL,Whole Life,US02,US Group,35,active
+MP01051,ANN,Annuity,US01,US Individual,36,active
+MP01052,LTC,Long-Term Care,CA01,Canada Individual,37,active
+MP01053,TERM,Term Life,US02,US Group,38,active
+MP01054,WL,Whole Life,US01,US Individual,39,active
+MP01055,ANN,Annuity,CA01,Canada Individual,40,active
+MP01056,LTC,Long-Term Care,US02,US Group,41,active
+MP01057,TERM,Term Life,US01,US Individual,42,active
+MP01058,WL,Whole Life,CA01,Canada Individual,43,active
+MP01059,ANN,Annuity,US02,US Group,44,active
+MP01060,LTC,Long-Term Care,US01,US Individual,45,active
+MP01061,TERM,Term Life,CA01,Canada Individual,46,active
+MP01062,WL,Whole Life,US02,US Group,47,active
+MP01063,ANN,Annuity,US01,US Individual,48,active
+MP01064,LTC,Long-Term Care,CA01,Canada Individual,49,active
+MP01065,TERM,Term Life,US02,US Group,50,active
+MP01066,WL,Whole Life,US01,US Individual,51,active
+MP01067,ANN,Annuity,CA01,Canada Individual,52,active
+MP01068,LTC,Long-Term Care,US02,US Group,53,active
+MP01069,TERM,Term Life,US01,US Individual,54,active
+MP01070,WL,Whole Life,CA01,Canada Individual,55,active
+MP01071,ANN,Annuity,US02,US Group,56,active
+MP01072,LTC,Long-Term Care,US01,US Individual,57,active
+MP01073,TERM,Term Life,CA01,Canada Individual,58,active
+MP01074,WL,Whole Life,US02,US Group,59,active
+MP01075,ANN,Annuity,US01,US Individual,60,active
+MP01076,LTC,Long-Term Care,CA01,Canada Individual,61,active
+MP01077,TERM,Term Life,US02,US Group,62,active
+MP01078,WL,Whole Life,US01,US Individual,63,active
+MP01079,ANN,Annuity,CA01,Canada Individual,64,active
+MP01080,LTC,Long-Term Care,US02,US Group,65,active
+MP01081,TERM,Term Life,US01,US Individual,66,active
+MP01082,WL,Whole Life,CA01,Canada Individual,67,active
+MP01083,ANN,Annuity,US02,US Group,68,active
+MP01084,LTC,Long-Term Care,US01,US Individual,69,active
+MP01085,TERM,Term Life,CA01,Canada Individual,70,active
+MP01086,WL,Whole Life,US02,US Group,71,active
+MP01087,ANN,Annuity,US01,US Individual,72,active
+MP01088,LTC,Long-Term Care,CA01,Canada Individual,73,active
+MP01089,TERM,Term Life,US02,US Group,74,active
+MP01090,WL,Whole Life,US01,US Individual,75,active
+MP01091,ANN,Annuity,CA01,Canada Individual,76,active
+MP01092,LTC,Long-Term Care,US02,US Group,35,active
+MP01093,TERM,Term Life,US01,US Individual,36,active
+MP01094,WL,Whole Life,CA01,Canada Individual,37,active
+MP01095,ANN,Annuity,US02,US Group,38,active
+MP01096,LTC,Long-Term Care,US01,US Individual,39,active
+MP01097,TERM,Term Life,CA01,Canada Individual,40,active
+MP01098,WL,Whole Life,US02,US Group,41,active
+MP01099,ANN,Annuity,US01,US Individual,42,active
+MP01100,LTC,Long-Term Care,CA01,Canada Individual,43,active
+MP01101,TERM,Term Life,US02,US Group,44,active
+MP01102,WL,Whole Life,US01,US Individual,45,active
+MP01103,ANN,Annuity,CA01,Canada Individual,46,active
+MP01104,LTC,Long-Term Care,US02,US Group,47,active
+MP01105,TERM,Term Life,US01,US Individual,48,active
+MP01106,WL,Whole Life,CA01,Canada Individual,49,active
+MP01107,ANN,Annuity,US02,US Group,50,active
+MP01108,LTC,Long-Term Care,US01,US Individual,51,active
+MP01109,TERM,Term Life,CA01,Canada Individual,52,active
+MP01110,WL,Whole Life,US02,US Group,53,active
+MP01111,ANN,Annuity,US01,US Individual,54,active
+MP01112,LTC,Long-Term Care,CA01,Canada Individual,55,active
+MP01113,TERM,Term Life,US02,US Group,56,active
+MP01114,WL,Whole Life,US01,US Individual,57,active
+MP01115,ANN,Annuity,CA01,Canada Individual,58,active
+MP01116,LTC,Long-Term Care,US02,US Group,59,active
+MP01117,TERM,Term Life,US01,US Individual,60,active
+MP01118,WL,Whole Life,CA01,Canada Individual,61,active
+MP01119,ANN,Annuity,US02,US Group,62,active
+MP01120,LTC,Long-Term Care,US01,US Individual,63,active
+MP01121,TERM,Term Life,CA01,Canada Individual,64,active
+MP01122,WL,Whole Life,US02,US Group,65,active
+MP01123,ANN,Annuity,US01,US Individual,66,active
+MP01124,LTC,Long-Term Care,CA01,Canada Individual,67,active
+MP01125,TERM,Term Life,US02,US Group,68,active
+MP01126,WL,Whole Life,US01,US Individual,69,active
+MP01127,ANN,Annuity,CA01,Canada Individual,70,active
+MP01128,LTC,Long-Term Care,US02,US Group,71,active
+MP01129,TERM,Term Life,US01,US Individual,72,active
+MP01130,WL,Whole Life,CA01,Canada Individual,73,active
+MP01131,ANN,Annuity,US02,US Group,74,active
+MP01132,LTC,Long-Term Care,US01,US Individual,75,active
+MP01133,TERM,Term Life,CA01,Canada Individual,76,active
+MP01134,WL,Whole Life,US02,US Group,35,active
+MP01135,ANN,Annuity,US01,US Individual,36,active
+MP01136,LTC,Long-Term Care,CA01,Canada Individual,37,active
+MP01137,TERM,Term Life,US02,US Group,38,active
+MP01138,WL,Whole Life,US01,US Individual,39,active
+MP01139,ANN,Annuity,CA01,Canada Individual,40,active
+MP01140,LTC,Long-Term Care,US02,US Group,41,active
+MP01141,TERM,Term Life,US01,US Individual,42,active
+MP01142,WL,Whole Life,CA01,Canada Individual,43,active
+MP01143,ANN,Annuity,US02,US Group,44,active
+MP01144,LTC,Long-Term Care,US01,US Individual,45,active
+MP01145,TERM,Term Life,CA01,Canada Individual,46,active
+MP01146,WL,Whole Life,US02,US Group,47,active
+MP01147,ANN,Annuity,US01,US Individual,48,active
+MP01148,LTC,Long-Term Care,CA01,Canada Individual,49,active
+MP01149,TERM,Term Life,US02,US Group,50,active
+MP01150,WL,Whole Life,US01,US Individual,51,active
+MP01151,ANN,Annuity,CA01,Canada Individual,52,active
+MP01152,LTC,Long-Term Care,US02,US Group,53,active
+MP01153,TERM,Term Life,US01,US Individual,54,active
+MP01154,WL,Whole Life,CA01,Canada Individual,55,active
+MP01155,ANN,Annuity,US02,US Group,56,active
+MP01156,LTC,Long-Term Care,US01,US Individual,57,active
+MP01157,TERM,Term Life,CA01,Canada Individual,58,active
+MP01158,WL,Whole Life,US02,US Group,59,active
+MP01159,ANN,Annuity,US01,US Individual,60,active
+MP01160,LTC,Long-Term Care,CA01,Canada Individual,61,active
+MP01161,TERM,Term Life,US02,US Group,62,active
+MP01162,WL,Whole Life,US01,US Individual,63,active
+MP01163,ANN,Annuity,CA01,Canada Individual,64,active
+MP01164,LTC,Long-Term Care,US02,US Group,65,active
+MP01165,TERM,Term Life,US01,US Individual,66,active
+MP01166,WL,Whole Life,CA01,Canada Individual,67,active
+MP01167,ANN,Annuity,US02,US Group,68,active
+MP01168,LTC,Long-Term Care,US01,US Individual,69,active
+MP01169,TERM,Term Life,CA01,Canada Individual,70,active
+MP01170,WL,Whole Life,US02,US Group,71,active
+MP01171,ANN,Annuity,US01,US Individual,72,active
+MP01172,LTC,Long-Term Care,CA01,Canada Individual,73,active
+MP01173,TERM,Term Life,US02,US Group,74,active
+MP01174,WL,Whole Life,US01,US Individual,75,active
+MP01175,ANN,Annuity,CA01,Canada Individual,76,active
+MP01176,LTC,Long-Term Care,US02,US Group,35,active
+MP01177,TERM,Term Life,US01,US Individual,36,active
+MP01178,WL,Whole Life,CA01,Canada Individual,37,active
+MP01179,ANN,Annuity,US02,US Group,38,active
+MP01180,LTC,Long-Term Care,US01,US Individual,39,active
+MP01181,TERM,Term Life,CA01,Canada Individual,40,active
+MP01182,WL,Whole Life,US02,US Group,41,active
+MP01183,ANN,Annuity,US01,US Individual,42,active
+MP01184,LTC,Long-Term Care,CA01,Canada Individual,43,active
+MP01185,TERM,Term Life,US02,US Group,44,active
+MP01186,WL,Whole Life,US01,US Individual,45,active
+MP01187,ANN,Annuity,CA01,Canada Individual,46,active
+MP01188,LTC,Long-Term Care,US02,US Group,47,active
+MP01189,TERM,Term Life,US01,US Individual,48,active
+MP01190,WL,Whole Life,CA01,Canada Individual,49,active
+MP01191,ANN,Annuity,US02,US Group,50,active
+MP01192,LTC,Long-Term Care,US01,US Individual,51,active
+MP01193,TERM,Term Life,CA01,Canada Individual,52,active
+MP01194,WL,Whole Life,US02,US Group,53,active
+MP01195,ANN,Annuity,US01,US Individual,54,active
+MP01196,LTC,Long-Term Care,CA01,Canada Individual,55,active
+MP01197,TERM,Term Life,US02,US Group,56,active
+MP01198,WL,Whole Life,US01,US Individual,57,active
+MP01199,ANN,Annuity,CA01,Canada Individual,58,active
+MP01200,LTC,Long-Term Care,US02,US Group,59,active
+MP01201,TERM,Term Life,US01,US Individual,60,active
+MP01202,WL,Whole Life,CA01,Canada Individual,61,active
+MP01203,ANN,Annuity,US02,US Group,62,active
+MP01204,LTC,Long-Term Care,US01,US Individual,63,active
+MP01205,TERM,Term Life,CA01,Canada Individual,64,active
+MP01206,WL,Whole Life,US02,US Group,65,active
+MP01207,ANN,Annuity,US01,US Individual,66,active
+MP01208,LTC,Long-Term Care,CA01,Canada Individual,67,active
+MP01209,TERM,Term Life,US02,US Group,68,active
+MP01210,WL,Whole Life,US01,US Individual,69,active
+MP01211,ANN,Annuity,CA01,Canada Individual,70,active
+MP01212,LTC,Long-Term Care,US02,US Group,71,active
+MP01213,TERM,Term Life,US01,US Individual,72,active
+MP01214,WL,Whole Life,CA01,Canada Individual,73,active
+MP01215,ANN,Annuity,US02,US Group,74,active
+MP01216,LTC,Long-Term Care,US01,US Individual,75,active
+MP01217,TERM,Term Life,CA01,Canada Individual,76,active
+MP01218,WL,Whole Life,US02,US Group,35,active
+MP01219,ANN,Annuity,US01,US Individual,36,active
+MP01220,LTC,Long-Term Care,CA01,Canada Individual,37,active
+MP01221,TERM,Term Life,US02,US Group,38,active
+MP01222,WL,Whole Life,US01,US Individual,39,active
+MP01223,ANN,Annuity,CA01,Canada Individual,40,active
+MP01224,LTC,Long-Term Care,US02,US Group,41,active
+MP01225,TERM,Term Life,US01,US Individual,42,active
+MP01226,WL,Whole Life,CA01,Canada Individual,43,active
+MP01227,ANN,Annuity,US02,US Group,44,active
+MP01228,LTC,Long-Term Care,US01,US Individual,45,active
+MP01229,TERM,Term Life,CA01,Canada Individual,46,active
+MP01230,WL,Whole Life,US02,US Group,47,active
+MP01231,ANN,Annuity,US01,US Individual,48,active
+MP01232,LTC,Long-Term Care,CA01,Canada Individual,49,active
+MP01233,TERM,Term Life,US02,US Group,50,active
+MP01234,WL,Whole Life,US01,US Individual,51,active
+MP01235,ANN,Annuity,CA01,Canada Individual,52,active
+MP01236,LTC,Long-Term Care,US02,US Group,53,active
+MP01237,TERM,Term Life,US01,US Individual,54,active
+MP01238,WL,Whole Life,CA01,Canada Individual,55,active
+MP01239,ANN,Annuity,US02,US Group,56,active
+MP01240,LTC,Long-Term Care,US01,US Individual,57,active
+MP01241,TERM,Term Life,CA01,Canada Individual,58,active
+MP01242,WL,Whole Life,US02,US Group,59,active
+MP01243,ANN,Annuity,US01,US Individual,60,active
+MP01244,LTC,Long-Term Care,CA01,Canada Individual,61,active
+MP01245,TERM,Term Life,US02,US Group,62,active
+MP01246,WL,Whole Life,US01,US Individual,63,active
+MP01247,ANN,Annuity,CA01,Canada Individual,64,active
+MP01248,LTC,Long-Term Care,US02,US Group,65,active
+MP01249,TERM,Term Life,US01,US Individual,66,active
+MP01250,WL,Whole Life,CA01,Canada Individual,67,active
+MP01251,ANN,Annuity,US02,US Group,68,active
+MP01252,LTC,Long-Term Care,US01,US Individual,69,active
+MP01253,TERM,Term Life,CA01,Canada Individual,70,active
+MP01254,WL,Whole Life,US02,US Group,71,active
+MP01255,ANN,Annuity,US01,US Individual,72,active
+MP01256,LTC,Long-Term Care,CA01,Canada Individual,73,active
+MP01257,TERM,Term Life,US02,US Group,74,active
+MP01258,WL,Whole Life,US01,US Individual,75,active
+MP01259,ANN,Annuity,CA01,Canada Individual,76,active
+MP01260,LTC,Long-Term Care,US02,US Group,35,active
+MP01261,TERM,Term Life,US01,US Individual,36,active
+MP01262,WL,Whole Life,CA01,Canada Individual,37,active
+MP01263,ANN,Annuity,US02,US Group,38,active
+MP01264,LTC,Long-Term Care,US01,US Individual,39,active
+MP01265,TERM,Term Life,CA01,Canada Individual,40,active
+MP01266,WL,Whole Life,US02,US Group,41,active
+MP01267,ANN,Annuity,US01,US Individual,42,active
+MP01268,LTC,Long-Term Care,CA01,Canada Individual,43,active
+MP01269,TERM,Term Life,US02,US Group,44,active
+MP01270,WL,Whole Life,US01,US Individual,45,active
+MP01271,ANN,Annuity,CA01,Canada Individual,46,active
+MP01272,LTC,Long-Term Care,US02,US Group,47,active
+MP01273,TERM,Term Life,US01,US Individual,48,active
+MP01274,WL,Whole Life,CA01,Canada Individual,49,active
+MP01275,ANN,Annuity,US02,US Group,50,active
+MP01276,LTC,Long-Term Care,US01,US Individual,51,active
+MP01277,TERM,Term Life,CA01,Canada Individual,52,active
+MP01278,WL,Whole Life,US02,US Group,53,active
+MP01279,ANN,Annuity,US01,US Individual,54,active
+MP01280,LTC,Long-Term Care,CA01,Canada Individual,55,active
+MP01281,TERM,Term Life,US02,US Group,56,active
+MP01282,WL,Whole Life,US01,US Individual,57,active
+MP01283,ANN,Annuity,CA01,Canada Individual,58,active
+MP01284,LTC,Long-Term Care,US02,US Group,59,active
+MP01285,TERM,Term Life,US01,US Individual,60,active
+MP01286,WL,Whole Life,CA01,Canada Individual,61,active
+MP01287,ANN,Annuity,US02,US Group,62,active
+MP01288,LTC,Long-Term Care,US01,US Individual,63,active
+MP01289,TERM,Term Life,CA01,Canada Individual,64,active
+MP01290,WL,Whole Life,US02,US Group,65,active
+MP01291,ANN,Annuity,US01,US Individual,66,active
+MP01292,LTC,Long-Term Care,CA01,Canada Individual,67,active
+MP01293,TERM,Term Life,US02,US Group,68,active
+MP01294,WL,Whole Life,US01,US Individual,69,active
+MP01295,ANN,Annuity,CA01,Canada Individual,70,active
+MP01296,LTC,Long-Term Care,US02,US Group,71,active
+MP01297,TERM,Term Life,US01,US Individual,72,active
+MP01298,WL,Whole Life,CA01,Canada Individual,73,active
+MP01299,ANN,Annuity,US02,US Group,74,active
+MP01300,LTC,Long-Term Care,US01,US Individual,75,active
+MP01301,TERM,Term Life,CA01,Canada Individual,76,active
+MP01302,WL,Whole Life,US02,US Group,35,active
+MP01303,ANN,Annuity,US01,US Individual,36,active
+MP01304,LTC,Long-Term Care,CA01,Canada Individual,37,active
+MP01305,TERM,Term Life,US02,US Group,38,active
+MP01306,WL,Whole Life,US01,US Individual,39,active
+MP01307,ANN,Annuity,CA01,Canada Individual,40,active
+MP01308,LTC,Long-Term Care,US02,US Group,41,active
+MP01309,TERM,Term Life,US01,US Individual,42,active
+MP01310,WL,Whole Life,CA01,Canada Individual,43,active
+MP01311,ANN,Annuity,US02,US Group,44,active
+MP01312,LTC,Long-Term Care,US01,US Individual,45,active
+MP01313,TERM,Term Life,CA01,Canada Individual,46,active
+MP01314,WL,Whole Life,US02,US Group,47,active
+MP01315,ANN,Annuity,US01,US Individual,48,active
+MP01316,LTC,Long-Term Care,CA01,Canada Individual,49,active
+MP01317,TERM,Term Life,US02,US Group,50,active
+MP01318,WL,Whole Life,US01,US Individual,51,active
+MP01319,ANN,Annuity,CA01,Canada Individual,52,active
+MP01320,LTC,Long-Term Care,US02,US Group,53,active
+MP01321,TERM,Term Life,US01,US Individual,54,active
+MP01322,WL,Whole Life,CA01,Canada Individual,55,active
+MP01323,ANN,Annuity,US02,US Group,56,active
+MP01324,LTC,Long-Term Care,US01,US Individual,57,active
+MP01325,TERM,Term Life,CA01,Canada Individual,58,active
+MP01326,WL,Whole Life,US02,US Group,59,active
+MP01327,ANN,Annuity,US01,US Individual,60,active
+MP01328,LTC,Long-Term Care,CA01,Canada Individual,61,active
+MP01329,TERM,Term Life,US02,US Group,62,active
+MP01330,WL,Whole Life,US01,US Individual,63,active
+MP01331,ANN,Annuity,CA01,Canada Individual,64,active
+MP01332,LTC,Long-Term Care,US02,US Group,65,active
+MP01333,TERM,Term Life,US01,US Individual,66,active
+MP01334,WL,Whole Life,CA01,Canada Individual,67,active
+MP01335,ANN,Annuity,US02,US Group,68,active
+MP01336,LTC,Long-Term Care,US01,US Individual,69,active
+MP01337,TERM,Term Life,CA01,Canada Individual,70,active
+MP01338,WL,Whole Life,US02,US Group,71,active
+MP01339,ANN,Annuity,US01,US Individual,72,active
+MP01340,LTC,Long-Term Care,CA01,Canada Individual,73,active
+MP01341,TERM,Term Life,US02,US Group,74,active
+MP01342,WL,Whole Life,US01,US Individual,75,active
+MP01343,ANN,Annuity,CA01,Canada Individual,76,active
+MP01344,LTC,Long-Term Care,US02,US Group,35,active
+MP01345,TERM,Term Life,US01,US Individual,36,active
+MP01346,WL,Whole Life,CA01,Canada Individual,37,active
+MP01347,ANN,Annuity,US02,US Group,38,active
+MP01348,LTC,Long-Term Care,US01,US Individual,39,active
+MP01349,TERM,Term Life,CA01,Canada Individual,40,active
+MP01350,WL,Whole Life,US02,US Group,41,active
+MP01351,ANN,Annuity,US01,US Individual,42,active
+MP01352,LTC,Long-Term Care,CA01,Canada Individual,43,active
+MP01353,TERM,Term Life,US02,US Group,44,active
+MP01354,WL,Whole Life,US01,US Individual,45,active
+MP01355,ANN,Annuity,CA01,Canada Individual,46,active
+MP01356,LTC,Long-Term Care,US02,US Group,47,active
+MP01357,TERM,Term Life,US01,US Individual,48,active
+MP01358,WL,Whole Life,CA01,Canada Individual,49,active
+MP01359,ANN,Annuity,US02,US Group,50,active
+MP01360,LTC,Long-Term Care,US01,US Individual,51,active
+MP01361,TERM,Term Life,CA01,Canada Individual,52,active
+MP01362,WL,Whole Life,US02,US Group,53,active
+MP01363,ANN,Annuity,US01,US Individual,54,active
+MP01364,LTC,Long-Term Care,CA01,Canada Individual,55,active
+MP01365,TERM,Term Life,US02,US Group,56,active
+MP01366,WL,Whole Life,US01,US Individual,57,active
+MP01367,ANN,Annuity,CA01,Canada Individual,58,active
+MP01368,LTC,Long-Term Care,US02,US Group,59,active
+MP01369,TERM,Term Life,US01,US Individual,60,active
+MP01370,WL,Whole Life,CA01,Canada Individual,61,active
+MP01371,ANN,Annuity,US02,US Group,62,active
+MP01372,LTC,Long-Term Care,US01,US Individual,63,active
+MP01373,TERM,Term Life,CA01,Canada Individual,64,active
+MP01374,WL,Whole Life,US02,US Group,65,active
+MP01375,ANN,Annuity,US01,US Individual,66,active
+MP01376,LTC,Long-Term Care,CA01,Canada Individual,67,active
+MP01377,TERM,Term Life,US02,US Group,68,active
+MP01378,WL,Whole Life,US01,US Individual,69,active
+MP01379,ANN,Annuity,CA01,Canada Individual,70,active
+MP01380,LTC,Long-Term Care,US02,US Group,71,active
+MP01381,TERM,Term Life,US01,US Individual,72,active
+MP01382,WL,Whole Life,CA01,Canada Individual,73,active
+MP01383,ANN,Annuity,US02,US Group,74,active
+MP01384,LTC,Long-Term Care,US01,US Individual,75,active
+MP01385,TERM,Term Life,CA01,Canada Individual,76,active
+MP01386,WL,Whole Life,US02,US Group,35,active
+MP01387,ANN,Annuity,US01,US Individual,36,active
+MP01388,LTC,Long-Term Care,CA01,Canada Individual,37,active
+MP01389,TERM,Term Life,US02,US Group,38,active
+MP01390,WL,Whole Life,US01,US Individual,39,active
+MP01391,ANN,Annuity,CA01,Canada Individual,40,active
+MP01392,LTC,Long-Term Care,US02,US Group,41,active
+MP01393,TERM,Term Life,US01,US Individual,42,active
+MP01394,WL,Whole Life,CA01,Canada Individual,43,active
+MP01395,ANN,Annuity,US02,US Group,44,active
+MP01396,LTC,Long-Term Care,US01,US Individual,45,active
+MP01397,TERM,Term Life,CA01,Canada Individual,46,active
+MP01398,WL,Whole Life,US02,US Group,47,active
+MP01399,ANN,Annuity,US01,US Individual,48,active
+MP01400,LTC,Long-Term Care,CA01,Canada Individual,49,active
+MP01401,TERM,Term Life,US02,US Group,50,active
+MP01402,WL,Whole Life,US01,US Individual,51,active
+MP01403,ANN,Annuity,CA01,Canada Individual,52,active
+MP01404,LTC,Long-Term Care,US02,US Group,53,active
+MP01405,TERM,Term Life,US01,US Individual,54,active
+MP01406,WL,Whole Life,CA01,Canada Individual,55,active
+MP01407,ANN,Annuity,US02,US Group,56,active
+MP01408,LTC,Long-Term Care,US01,US Individual,57,active
+MP01409,TERM,Term Life,CA01,Canada Individual,58,active
+MP01410,WL,Whole Life,US02,US Group,59,active
+MP01411,ANN,Annuity,US01,US Individual,60,active
+MP01412,LTC,Long-Term Care,CA01,Canada Individual,61,active
+MP01413,TERM,Term Life,US02,US Group,62,active
+MP01414,WL,Whole Life,US01,US Individual,63,active
+MP01415,ANN,Annuity,CA01,Canada Individual,64,active
+MP01416,LTC,Long-Term Care,US02,US Group,65,active
+MP01417,TERM,Term Life,US01,US Individual,66,active
+MP01418,WL,Whole Life,CA01,Canada Individual,67,active
+MP01419,ANN,Annuity,US02,US Group,68,active
+MP01420,LTC,Long-Term Care,US01,US Individual,69,active
+MP01421,TERM,Term Life,CA01,Canada Individual,70,active
+MP01422,WL,Whole Life,US02,US Group,71,active
+MP01423,ANN,Annuity,US01,US Individual,72,active
+MP01424,LTC,Long-Term Care,CA01,Canada Individual,73,active
+MP01425,TERM,Term Life,US02,US Group,74,active
+MP01426,WL,Whole Life,US01,US Individual,75,active
+MP01427,ANN,Annuity,CA01,Canada Individual,76,active
+MP01428,LTC,Long-Term Care,US02,US Group,35,active
+MP01429,TERM,Term Life,US01,US Individual,36,active
+MP01430,WL,Whole Life,CA01,Canada Individual,37,active
+MP01431,ANN,Annuity,US02,US Group,38,active
+MP01432,LTC,Long-Term Care,US01,US Individual,39,active
+MP01433,TERM,Term Life,CA01,Canada Individual,40,active
+MP01434,WL,Whole Life,US02,US Group,41,active
+MP01435,ANN,Annuity,US01,US Individual,42,active
+MP01436,LTC,Long-Term Care,CA01,Canada Individual,43,active
+MP01437,TERM,Term Life,US02,US Group,44,active
+MP01438,WL,Whole Life,US01,US Individual,45,active
+MP01439,ANN,Annuity,CA01,Canada Individual,46,active
+MP01440,LTC,Long-Term Care,US02,US Group,47,active
+MP01441,TERM,Term Life,US01,US Individual,48,active
+MP01442,WL,Whole Life,CA01,Canada Individual,49,active
+MP01443,ANN,Annuity,US02,US Group,50,active
+MP01444,LTC,Long-Term Care,US01,US Individual,51,active
+MP01445,TERM,Term Life,CA01,Canada Individual,52,active
+MP01446,WL,Whole Life,US02,US Group,53,active
+MP01447,ANN,Annuity,US01,US Individual,54,active
+MP01448,LTC,Long-Term Care,CA01,Canada Individual,55,active
+MP01449,TERM,Term Life,US02,US Group,56,active
+MP01450,WL,Whole Life,US01,US Individual,57,active
+MP01451,ANN,Annuity,CA01,Canada Individual,58,active
+MP01452,LTC,Long-Term Care,US02,US Group,59,active
+MP01453,TERM,Term Life,US01,US Individual,60,active
+MP01454,WL,Whole Life,CA01,Canada Individual,61,active
+MP01455,ANN,Annuity,US02,US Group,62,active
+MP01456,LTC,Long-Term Care,US01,US Individual,63,active
+MP01457,TERM,Term Life,CA01,Canada Individual,64,active
+MP01458,WL,Whole Life,US02,US Group,65,active
+MP01459,ANN,Annuity,US01,US Individual,66,active
+MP01460,LTC,Long-Term Care,CA01,Canada Individual,67,active
+MP01461,TERM,Term Life,US02,US Group,68,active
+MP01462,WL,Whole Life,US01,US Individual,69,active
+MP01463,ANN,Annuity,CA01,Canada Individual,70,active
+MP01464,LTC,Long-Term Care,US02,US Group,71,active
+MP01465,TERM,Term Life,US01,US Individual,72,active
+MP01466,WL,Whole Life,CA01,Canada Individual,73,active
+MP01467,ANN,Annuity,US02,US Group,74,active
+MP01468,LTC,Long-Term Care,US01,US Individual,75,active
+MP01469,TERM,Term Life,CA01,Canada Individual,76,active
+MP01470,WL,Whole Life,US02,US Group,35,active
+MP01471,ANN,Annuity,US01,US Individual,36,active
+MP01472,LTC,Long-Term Care,CA01,Canada Individual,37,active
+MP01473,TERM,Term Life,US02,US Group,38,active
+MP01474,WL,Whole Life,US01,US Individual,39,active
+MP01475,ANN,Annuity,CA01,Canada Individual,40,active
+MP01476,LTC,Long-Term Care,US02,US Group,41,active
+MP01477,TERM,Term Life,US01,US Individual,42,active
+MP01478,WL,Whole Life,CA01,Canada Individual,43,active
+MP01479,ANN,Annuity,US02,US Group,44,active
+MP01480,LTC,Long-Term Care,US01,US Individual,45,active
+MP01481,TERM,Term Life,CA01,Canada Individual,46,active
+MP01482,WL,Whole Life,US02,US Group,47,active
+MP01483,ANN,Annuity,US01,US Individual,48,active
+MP01484,LTC,Long-Term Care,CA01,Canada Individual,49,active
+MP01485,TERM,Term Life,US02,US Group,50,active
+MP01486,WL,Whole Life,US01,US Individual,51,active
+MP01487,ANN,Annuity,CA01,Canada Individual,52,active
+MP01488,LTC,Long-Term Care,US02,US Group,53,active
+MP01489,TERM,Term Life,US01,US Individual,54,active
+MP01490,WL,Whole Life,CA01,Canada Individual,55,active
+MP01491,ANN,Annuity,US02,US Group,56,active
+MP01492,LTC,Long-Term Care,US01,US Individual,57,active
+MP01493,TERM,Term Life,CA01,Canada Individual,58,active
+MP01494,WL,Whole Life,US02,US Group,59,active
+MP01495,ANN,Annuity,US01,US Individual,60,active
+MP01496,LTC,Long-Term Care,CA01,Canada Individual,61,active
+MP01497,TERM,Term Life,US02,US Group,62,active
+MP01498,WL,Whole Life,US01,US Individual,63,active
+MP01499,ANN,Annuity,CA01,Canada Individual,64,active
+MP01500,LTC,Long-Term Care,US02,US Group,65,active
+MP01501,TERM,Term Life,US01,US Individual,66,active
+MP01502,WL,Whole Life,CA01,Canada Individual,67,active
+MP01503,ANN,Annuity,US02,US Group,68,active
+MP01504,LTC,Long-Term Care,US01,US Individual,69,active
+MP01505,TERM,Term Life,CA01,Canada Individual,70,active
+MP01506,WL,Whole Life,US02,US Group,71,active
+MP01507,ANN,Annuity,US01,US Individual,72,active
+MP01508,LTC,Long-Term Care,CA01,Canada Individual,73,active
+MP01509,TERM,Term Life,US02,US Group,74,active
+MP01510,WL,Whole Life,US01,US Individual,75,active
+MP01511,ANN,Annuity,CA01,Canada Individual,76,active
+MP01512,LTC,Long-Term Care,US02,US Group,35,active
+MP01513,TERM,Term Life,US01,US Individual,36,active
+MP01514,WL,Whole Life,CA01,Canada Individual,37,active
+MP01515,ANN,Annuity,US02,US Group,38,active
+MP01516,LTC,Long-Term Care,US01,US Individual,39,active
+MP01517,TERM,Term Life,CA01,Canada Individual,40,active
+MP01518,WL,Whole Life,US02,US Group,41,active
+MP01519,ANN,Annuity,US01,US Individual,42,active
+MP01520,LTC,Long-Term Care,CA01,Canada Individual,43,active
+MP01521,TERM,Term Life,US02,US Group,44,active
+MP01522,WL,Whole Life,US01,US Individual,45,active
+MP01523,ANN,Annuity,CA01,Canada Individual,46,active
+MP01524,LTC,Long-Term Care,US02,US Group,47,active
+MP01525,TERM,Term Life,US01,US Individual,48,active
+MP01526,WL,Whole Life,CA01,Canada Individual,49,active
+MP01527,ANN,Annuity,US02,US Group,50,active
+MP01528,LTC,Long-Term Care,US01,US Individual,51,active
+MP01529,TERM,Term Life,CA01,Canada Individual,52,active
+MP01530,WL,Whole Life,US02,US Group,53,active
+MP01531,ANN,Annuity,US01,US Individual,54,active
+MP01532,LTC,Long-Term Care,CA01,Canada Individual,55,active
+MP01533,TERM,Term Life,US02,US Group,56,active
+MP01534,WL,Whole Life,US01,US Individual,57,active
+MP01535,ANN,Annuity,CA01,Canada Individual,58,active
+MP01536,LTC,Long-Term Care,US02,US Group,59,active
+MP01537,TERM,Term Life,US01,US Individual,60,active
+MP01538,WL,Whole Life,CA01,Canada Individual,61,active
+MP01539,ANN,Annuity,US02,US Group,62,active
+MP01540,LTC,Long-Term Care,US01,US Individual,63,active
+MP01541,TERM,Term Life,CA01,Canada Individual,64,active
+MP01542,WL,Whole Life,US02,US Group,65,active
+MP01543,ANN,Annuity,US01,US Individual,66,active
+MP01544,LTC,Long-Term Care,CA01,Canada Individual,67,active
+MP01545,TERM,Term Life,US02,US Group,68,active
+MP01546,WL,Whole Life,US01,US Individual,69,active
+MP01547,ANN,Annuity,CA01,Canada Individual,70,active
+MP01548,LTC,Long-Term Care,US02,US Group,71,active
+MP01549,TERM,Term Life,US01,US Individual,72,active
+MP01550,WL,Whole Life,CA01,Canada Individual,73,active
+MP01551,ANN,Annuity,US02,US Group,74,active
+MP01552,LTC,Long-Term Care,US01,US Individual,75,active
+MP01553,TERM,Term Life,CA01,Canada Individual,76,active
+MP01554,WL,Whole Life,US02,US Group,35,active
+MP01555,ANN,Annuity,US01,US Individual,36,active
+MP01556,LTC,Long-Term Care,CA01,Canada Individual,37,active
+MP01557,TERM,Term Life,US02,US Group,38,active
+MP01558,WL,Whole Life,US01,US Individual,39,active
+MP01559,ANN,Annuity,CA01,Canada Individual,40,active
+MP01560,LTC,Long-Term Care,US02,US Group,41,active
+MP01561,TERM,Term Life,US01,US Individual,42,active
+MP01562,WL,Whole Life,CA01,Canada Individual,43,active
+MP01563,ANN,Annuity,US02,US Group,44,active
+MP01564,LTC,Long-Term Care,US01,US Individual,45,active
+MP01565,TERM,Term Life,CA01,Canada Individual,46,active
+MP01566,WL,Whole Life,US02,US Group,47,active
+MP01567,ANN,Annuity,US01,US Individual,48,active
+MP01568,LTC,Long-Term Care,CA01,Canada Individual,49,active
+MP01569,TERM,Term Life,US02,US Group,50,active
+MP01570,WL,Whole Life,US01,US Individual,51,active
+MP01571,ANN,Annuity,CA01,Canada Individual,52,active
+MP01572,LTC,Long-Term Care,US02,US Group,53,active
+MP01573,TERM,Term Life,US01,US Individual,54,active
+MP01574,WL,Whole Life,CA01,Canada Individual,55,active
+MP01575,ANN,Annuity,US02,US Group,56,active
+MP01576,LTC,Long-Term Care,US01,US Individual,57,active
+MP01577,TERM,Term Life,CA01,Canada Individual,58,active
+MP01578,WL,Whole Life,US02,US Group,59,active
+MP01579,ANN,Annuity,US01,US Individual,60,active
+MP01580,LTC,Long-Term Care,CA01,Canada Individual,61,active
+MP01581,TERM,Term Life,US02,US Group,62,active
+MP01582,WL,Whole Life,US01,US Individual,63,active
+MP01583,ANN,Annuity,CA01,Canada Individual,64,active
+MP01584,LTC,Long-Term Care,US02,US Group,65,active
+MP01585,TERM,Term Life,US01,US Individual,66,active
+MP01586,WL,Whole Life,CA01,Canada Individual,67,active
+MP01587,ANN,Annuity,US02,US Group,68,active
+MP01588,LTC,Long-Term Care,US01,US Individual,69,active
+MP01589,TERM,Term Life,CA01,Canada Individual,70,active
+MP01590,WL,Whole Life,US02,US Group,71,active
+MP01591,ANN,Annuity,US01,US Individual,72,active
+MP01592,LTC,Long-Term Care,CA01,Canada Individual,73,active
+MP01593,TERM,Term Life,US02,US Group,74,active
+MP01594,WL,Whole Life,US01,US Individual,75,active
+MP01595,ANN,Annuity,CA01,Canada Individual,76,active
+MP01596,LTC,Long-Term Care,US02,US Group,35,active
+MP01597,TERM,Term Life,US01,US Individual,36,active
+MP01598,WL,Whole Life,CA01,Canada Individual,37,active
+MP01599,ANN,Annuity,US02,US Group,38,active
+MP01600,LTC,Long-Term Care,US01,US Individual,39,active

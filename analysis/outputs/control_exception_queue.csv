@@ -1,0 +1,5 @@
+control_type,high,low,medium
+completeness,12,24,12
+lineage,12,12,12
+outlier,12,24,12
+reconciliation,0,12,24

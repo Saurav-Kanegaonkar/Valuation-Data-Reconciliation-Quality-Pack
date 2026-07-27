@@ -1,0 +1,13 @@
+run_id,valuation_date,source_system,transformation_system,reporting_layer,status,freshness_minutes
+VAL-2026-01,2026-01-28,Azure SQL staging,Databricks valuation,Power BI semantic model,completed,94
+VAL-2026-02,2026-02-25,Azure SQL staging,Databricks valuation,Power BI semantic model,completed,95
+VAL-2026-03,2026-03-25,Azure SQL staging,Databricks valuation,Power BI semantic model,completed,96
+VAL-2026-04,2026-04-22,Azure SQL staging,Databricks valuation,Power BI semantic model,completed,97
+VAL-2026-05,2026-05-20,Azure SQL staging,Databricks valuation,Power BI semantic model,completed,98
+VAL-2026-06,2026-06-17,Azure SQL staging,Databricks valuation,Power BI semantic model,completed,94
+VAL-2026-07,2026-07-15,Azure SQL staging,Databricks valuation,Power BI semantic model,completed,95
+VAL-2026-08,2026-08-12,Azure SQL staging,Databricks valuation,Power BI semantic model,completed,96
+VAL-2026-09,2026-09-09,Azure SQL staging,Databricks valuation,Power BI semantic model,completed,97
+VAL-2026-10,2026-10-07,Azure SQL staging,Databricks valuation,Power BI semantic model,completed,98
+VAL-2026-11,2026-11-04,Azure SQL staging,Databricks valuation,Power BI semantic model,completed,94
+VAL-2026-12,2026-12-02,Azure SQL staging,Databricks valuation,Power BI semantic model,completed,95
